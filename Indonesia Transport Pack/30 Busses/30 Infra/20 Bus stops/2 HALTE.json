@@ -1,0 +1,52 @@
+[
+  {
+    "id":"$ITPYK_TEMP_BUS_TRJ",
+    "type":"template",
+    "category":"$ITPYK_CAT_BST01",
+    "width":1,"height":1,
+    "price": 5000,"price factor": 2,
+    "build time": 14,
+    "power": 0,"water": 0,
+    "draw ground": true,"needs road": true,
+    "influence passenger bus": 30,
+    "capacity": 60,
+    "rotation aware": true,
+    "car spawner":[
+      {
+        "cars":["$ITPYK_BUS_TRJ00"],
+        "radius":256,
+        "count":2,
+        "targets":["$ITPYK_BSH_TRJ00","$ITPYK_BSH_TRJ01","$ITPYK_BSH_TRJ02"]
+      }
+    ]
+  },
+  
+  {
+    "id":"$ITPYK_BSH_TRJ00",
+    "type":"public",
+    "template":"$ITPYK_TEMP_BUS_TRJ",
+    "frames":[
+      {"bmp":"Halte.png","w":32,"x":0,"count":2,"copies":1}
+    ]
+  },
+  {
+    "id":"$ITPYK_BSH_TRJ01",
+    "type":"public",
+    "template":"$ITPYK_TEMP_BUS_TRJ",
+    "frames":[
+      {"bmp":"Halte.png","w":32,"x":64,"count":2,"copies":1}
+    ]
+  },
+  {
+    "id":"$ITPYK_BSH_TRJ02",
+    "type":"public",
+    "template":"$ITPYK_TEMP_BUS_TRJ",
+    "frames":[
+      {"bmp":"Halte.png","w":32,"x":128,"count":2,"copies":1}
+    ]
+  }
+]:[
+      {"bmp":"Halte.png","w":32,"x":128,"count":2,"copies":1}
+    ]
+  }
+]

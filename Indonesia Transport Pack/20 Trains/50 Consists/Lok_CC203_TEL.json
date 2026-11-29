@@ -1,0 +1,22 @@
+[
+  {
+    "id": "$ITPYK_TRCC203_PULP",
+    "type": "train car",
+    "template": ["$ITPYK_TEMP_TRN01","$ITPYK_TEMP_MTFR"],
+    "speed": 1.6,
+    "frames": [
+      {"x":0,"y":0,"w":0,"h":0,"count":4}
+    ],
+    "tail": ["$K012_TR_CC203_KERTAS", "$car_null00", "$K012_TR_CC203_KERTASREV", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN", "$car_null00", "$ITPYK_TR_TSMN"]
+  },
+  {
+    "id": "$ITPYK_TRCC203_PULPGGW",
+    "type": "train car",
+    "template": ["$ITPYK_TEMP_TRN01","$ITPYK_TEMP_MTFR"],
+    "speed": 1.6,
+    "frames": [
+      {"x":0,"y":0,"w":0,"h":0,"count":4}
+    ],
+    "tail": ["$K012_TR_CC203_KERTAS", "$car_null00", "$K012_TR_CC203_KERTASREV", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW", "$car_null00", "$ITPYK_TR_TDGGW"]
+  }
+]

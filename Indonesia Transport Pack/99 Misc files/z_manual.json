@@ -1,0 +1,35 @@
+[
+  {
+    "once": true,
+    "id": "$ITPYK_LUAMAN00",
+    "type": "tool",
+    "category": "$ITPYK_CAT_ROOT01",
+    "preview frames": [{"bmp": "ITPMANUAL.png"}],
+    "title": "Manual",
+    "text": "This is Manual.",
+    "script": "#LuaWrapper",
+    "meta": {
+      "luawrapper": {
+        "script": "z_dialog.lua",
+        "dev": true
+      }
+    }
+  },
+  {
+    "id":"$ITPYK_LUA_CROSS00",
+    "type":"script",
+    "title":"Railway Crossing",
+    "script": "#LuaWrapper",
+    "meta": {
+      "luawrapper": {
+        "script": "crossing.lua",
+        "dev": true
+      }
+    }
+  }
+]er": {
+      "script": "cuscos.lua",
+      "dev": true
+    }
+  }
+}]

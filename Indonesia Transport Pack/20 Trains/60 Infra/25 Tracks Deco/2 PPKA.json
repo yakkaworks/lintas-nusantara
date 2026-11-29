@@ -1,0 +1,154 @@
+[
+  { "id": "$ITPYK_RACO_PKO1", "type": "animation", "frames": [{ "bmp": "Perlintasan.png", "x": 0, "w": 32, "handle y": 8, "handle x": 0 }] },
+  { "id": "$ITPYK_RACO_PKO2", "type": "animation", "frames": [{ "bmp": "Perlintasan.png", "x": 32, "w": 32, "handle y": 8, "handle x": 1 }] },
+
+  { "id": "$ITPYK_RACO_LK01", "type": "animation", "frames": [{ "bmp": "PPKA_A.png", "x": 0, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LK02", "type": "animation", "frames": [{ "bmp": "PPKA_A.png", "x": 32, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LK03", "type": "animation", "frames": [{ "bmp": "PPKA_A.png", "x": 64, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LK04", "type": "animation", "frames": [{ "bmp": "PPKA_A.png", "x": 96, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LKT01", "type": "animation", "frames": [{ "bmp": "PPKA_B.png", "x": 0, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LKT02", "type": "animation", "frames": [{ "bmp": "PPKA_B.png", "x": 32, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LKT03", "type": "animation", "frames": [{ "bmp": "PPKA_B.png", "x": 64, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LKT04", "type": "animation", "frames": [{ "bmp": "PPKA_B.png", "x": 96, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LKR01", "type": "animation", "frames": [{ "bmp": "PPKA_AR.png", "x": 0, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LKR02", "type": "animation", "frames": [{ "bmp": "PPKA_AR.png", "x": 32, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LKR03", "type": "animation", "frames": [{ "bmp": "PPKA_AR.png", "x": 64, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LKR04", "type": "animation", "frames": [{ "bmp": "PPKA_AR.png", "x": 96, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LKRT01", "type": "animation", "frames": [{ "bmp": "PPKA_BR.png", "x": 0, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LKRT02", "type": "animation", "frames": [{ "bmp": "PPKA_BR.png", "x": 32, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LKRT03", "type": "animation", "frames": [{ "bmp": "PPKA_BR.png", "x": 64, "w": 32, "handle y": 23 }] },
+  { "id": "$ITPYK_RACO_LKRT04", "type": "animation", "frames": [{ "bmp": "PPKA_BR.png", "x": 96, "w": 32, "handle y": 23 }] },
+
+  {
+    "id": "$ITPYK_RACO_CROSA",
+    "type": "road decoration",
+    "min dirs": 4,
+    "max dirs": 4,
+    "exclusive": true,
+    "template": "$ITPYK_TEMP_RD00",
+    "title id": "draft_ITPYK_STR_RWDCCR_title",
+    "text id": "draft_ITPYK_STR_RWDCCR_text",
+    "animation": [{ "id": "$ITPYK_RACO_PKO1" }],
+    "frame animation indices": [[0], [0], [0], [0], [0], [0], [0], [0], [0], ["0"], [0], [0], [0], [0], [0], [0]]
+  },
+  {
+    "id": "$ITPYK_RACO_CROSB",
+    "type": "road decoration",
+    "min dirs": 4,
+    "max dirs": 4,
+    "exclusive": true,
+    "template": "$ITPYK_TEMP_RD00",
+    "title id": "draft_ITPYK_STR_RWDCCR_title",
+    "text id": "draft_ITPYK_STR_RWDCCR_text",
+    "animation": [{ "id": "$ITPYK_RACO_PKO2" }],
+    "frame animation indices": [[0], [0], [0], [0], [0], [0], [0], [0], [0], ["0"], [0], [0], [0], [0], [0], [0]]
+  },
+  {
+    "id": "$ITPYK_RACO_PALABUK",
+    "type": "road decoration",
+    "title id": "draft_ITPYK_STR_RWDCGT_title",
+    "text id": "draft_ITPYK_STR_RWDCGT_text",
+    "template": "$ITPYK_TEMP_RD00",
+    "min dirs": 2,
+    "max dirs": 2,
+    "exclusive": true,
+    "required flag normal": true,
+    "required flag train": false,
+    "on click fun": [
+      {
+        "actions": [
+          { "type": "build", "id": "$ITPYK_RACO_PALATUP" },
+          { "type": "remove", "id": "$ITPYK_RACO_PALABUK" }
+        ]
+      }
+    ],
+    "animation": [{ "id": "$ITPYK_RACO_LK01" }, { "id": "$ITPYK_RACO_LK03" }],
+    "frame animation indices": [[0, 1], [0, 1], [1], [1], [0], [0], [], [], [0, 1], [0, 1], [1], [1], [0], [0], [], []],
+    "animation fg": [{ "id": "$ITPYK_RACO_LK02" }, { "id": "$ITPYK_RACO_LK04" }],
+    "frame animation fg indices": [[0, 1], [0], [0, 1], [0], [0, 1], [0], [0, 1], [0], [1], [], [1], [], [1], [], [1], []]
+  },
+  {
+    "id": "$ITPYK_RACO_PALATUP",
+    "old id": "$K012ITP_RACO_PALATUP",
+    "type": "road decoration",
+    "title id": "draft_ITPYK_STR_RWDCGT_title",
+    "text id": "draft_ITPYK_STR_RWDCGT_text",
+    "template": "$ITPYK_TEMP_RD00",
+    "min dirs": 2,
+    "max dirs": 2,
+    "speed": 0.005,
+    "hidden": true,
+    "exclusive": true,
+    "required flag normal": true,
+    "required flag train": false,
+    "on click fun": [
+      {
+        "actions": [
+          { "type": "build", "id": "$ITPYK_RACO_PALABUK" },
+          { "type": "remove", "id": "$ITPYK_RACO_PALABUK" }
+        ]
+      }
+    ],
+    "animation": [{ "id": "$ITPYK_RACO_LKT01" }, { "id": "$ITPYK_RACO_LKT03" }],
+    "frame animation indices": [[0, 1], [0, 1], [1], [1], [0], [0], [], [], [0, 1], [0, 1], [1], [1], [0], [0], [], []],
+    "animation fg": [{ "id": "$ITPYK_RACO_LKT02" }, { "id": "$ITPYK_RACO_LKT04" }],
+    "frame animation fg indices": [[0, 1], [0], [0, 1], [0], [0, 1], [0], [0, 1], [0], [1], [], [1], [], [1], [], [1], []]
+  },
+  {
+    "id": "$ITPYK_RACO_PLRBUK",
+    "old id": "$K012ITP_RACO_PALABUK",
+    "type": "road decoration",
+    "title id": "draft_ITPYK_STR_RWDCGT_title",
+    "text id": "draft_ITPYK_STR_RWDCGT_text",
+    "template": "$ITPYK_TEMP_RD00",
+    "min dirs": 2,
+    "max dirs": 2,
+    "exclusive": true,
+    "required flag normal": true,
+    "required flag train": false,
+    "on click fun": [
+      {
+        "actions": [
+          { "type": "build", "id": "$ITPYK_RACO_PLRTUP" },
+          { "type": "remove", "id": "$ITPYK_RACO_PLRBUK" }
+        ]
+      }
+    ],
+    "animation": [{ "id": "$ITPYK_RACO_LKR01" }, { "id": "$ITPYK_RACO_LKR03" }],
+    "frame animation indices": [[0, 1], [0, 1], [1], [1], [0], [0], [], [], [0, 1], [0, 1], [1], [1], [0], [0], [], []],
+    "animation fg": [{ "id": "$ITPYK_RACO_LKR02" }, { "id": "$ITPYK_RACO_LKR04" }],
+    "frame animation fg indices": [[0, 1], [0], [0, 1], [0], [0, 1], [0], [0, 1], [0], [1], [], [1], [], [1], [], [1], []]
+  },
+  {
+    "id": "$ITPYK_RACO_PLRTUP",
+    "old id": "$K012ITP_RACO_PALATUP",
+    "type": "road decoration",
+    "title id": "draft_ITPYK_STR_RWDCGT_title",
+    "text id": "draft_ITPYK_STR_RWDCGT_text",
+    "template": "$ITPYK_TEMP_RD00",
+    "min dirs": 2,
+    "max dirs": 2,
+    "speed": 0.005,
+    "hidden": true,
+    "exclusive": true,
+    "required flag normal": true,
+    "required flag train": false,
+    "on click fun": [
+      {
+        "actions": [
+          { "type": "build", "id": "$ITPYK_RACO_PLRBUK" },
+          { "type": "remove", "id": "$ITPYK_RACO_PLRBUK" }
+        ]
+      }
+    ],
+    "animation": [{ "id": "$ITPYK_RACO_LKRT01" }, { "id": "$ITPYK_RACO_LKRT03" }],
+    "frame animation indices": [[0, 1], [0, 1], [1], [1], [0], [0], [], [], [0, 1], [0, 1], [1], [1], [0], [0], [], []],
+    "animation fg": [{ "id": "$ITPYK_RACO_LKRT02" }, { "id": "$ITPYK_RACO_LKRT04" }],
+    "frame animation fg indices": [[0, 1], [0], [0, 1], [0], [0, 1], [0], [0, 1], [0], [1], [], [1], [], [1], [], [1], []]
+  }
+]
+: [[0, 1], [0, 1], [1], [1], [0], [0], [], [], [0, 1], [0, 1], [1], [1], [0], [0], [], []],
+    "animation fg": [{ "id": "$ITPYK_RACO_LKRT02" }, { "id": "$ITPYK_RACO_LKRT04" }],
+    "frame animation fg indices": [[0, 1], [0], [0, 1], [0], [0, 1], [0], [0, 1], [0], [1], [], [1], [], [1], [], [1], []]
+  }
+]

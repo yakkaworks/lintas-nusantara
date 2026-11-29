@@ -1,0 +1,149 @@
+[
+  {
+    "id": "$ITPYK_ANI_B25S",
+    "type": "animation",
+    "frames": [
+      {"bmp": "B25p1.png","count": 4,"w": 18},
+      {"bmp": "B25p1.png","w": 17,"x": 72},
+      {"bmp": "B25p1.png","w": 5,"x": 89},
+      {"bmp": "B25p1.png","w": 17,"x": 94},
+      {"bmp": "B25p1.png","w": 5,"x": 111},
+      {"bmp": "B25p2.png","count": 4,"w": 18},
+      {"bmp": "B25p2.png","w": 17,"x": 72},
+      {"bmp": "B25p2.png","w": 5,"x": 89},
+      {"bmp": "B25p2.png","w": 17,"x": 94},
+      {"bmp": "B25p2.png","w": 5,"x": 111}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  {
+    "id": "$ITPYK_ANI_B51S",
+    "type": "animation",
+    "frames": [
+      {"bmp": "B51p1.png","count": 4,"w": 18},
+      {"bmp": "B51p1.png","w": 17,"x": 72},
+      {"bmp": "B51p1.png","w": 5,"x": 89},
+      {"bmp": "B51p1.png","w": 17,"x": 94},
+      {"bmp": "B51p1.png","w": 5,"x": 111},
+      {"bmp": "B51p2.png","count": 4,"w": 18},
+      {"bmp": "B51p2.png","w": 17,"x": 72},
+      {"bmp": "B51p2.png","w": 5,"x": 89},
+      {"bmp": "B51p2.png","w": 17,"x": 94},
+      {"bmp": "B51p2.png","w": 5,"x": 111}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  {
+    "id": "$ITPYK_ANI_C12S",
+    "type": "animation",
+    "frames": [
+      {"bmp": "C12p1.png","count": 4,"w": 18},
+      {"bmp": "C12p1.png","w": 17,"x": 72},
+      {"bmp": "C12p1.png","w": 5,"x": 89},
+      {"bmp": "C12p1.png","w": 17,"x": 94},
+      {"bmp": "C12p1.png","w": 5,"x": 111},
+      {"bmp": "C12p2.png","count": 4,"w": 18},
+      {"bmp": "C12p2.png","w": 17,"x": 72},
+      {"bmp": "C12p2.png","w": 5,"x": 89},
+      {"bmp": "C12p2.png","w": 17,"x": 94},
+      {"bmp": "C12p2.png","w": 5,"x": 111}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  {
+    "id": "$ITPYK_ANI_D14S",
+    "type": "animation",
+    "frames": [
+      {"bmp": "D14p1.png","count": 4,"w": 20},
+      {"bmp": "D14p1.png","w": 17,"x": 80},
+      {"bmp": "D14p1.png","w": 5,"x": 97},
+      {"bmp": "D14p1.png","w": 17,"x": 102},
+      {"bmp": "D14p1.png","w": 5,"x": 119},
+      {"bmp": "D14p2.png","count": 4,"w": 20},
+      {"bmp": "D14p2.png","w": 17,"x": 80},
+      {"bmp": "D14p2.png","w": 5,"x": 97},
+      {"bmp": "D14p2.png","w": 17,"x": 102},
+      {"bmp": "D14p2.png","w": 5,"x": 119}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  {
+    "id": "$ITPYK_ANI_E10S",
+    "type": "animation",
+    "frames": [
+      {"bmp": "E10p1.png","count": 4,"w": 20},
+      {"bmp": "E10p1.png","w": 17,"x": 80},
+      {"bmp": "E10p1.png","w": 5,"x": 97},
+      {"bmp": "E10p1.png","w": 17,"x": 102},
+      {"bmp": "E10p1.png","w": 5,"x": 119},
+      {"bmp": "E10p2.png","count": 4,"w": 20},
+      {"bmp": "E10p2.png","w": 17,"x": 80},
+      {"bmp": "E10p2.png","w": 5,"x": 97},
+      {"bmp": "E10p2.png","w": 17,"x": 102},
+      {"bmp": "E10p2.png","w": 5,"x": 119}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  
+  {
+    "id": "$ITPYK_ANI_SMS",
+    "type": "animation",
+    "frames": [
+      {"bmp": "SmokeS1.png","count": 4,"w": 18,"handle y":4},
+      {"bmp": "SmokeS1.png","w": 17,"x": 72,"handle y":4},
+      {"bmp": "SmokeS1.png","w": 5,"x": 89,"handle y":4},
+      {"bmp": "SmokeS1.png","w": 17,"x": 94,"handle y":4},
+      {"bmp": "SmokeS1.png","w": 5,"x": 111,"handle y":4},
+      {"bmp": "SmokeS2.png","count": 4,"w": 18,"handle y":4},
+      {"bmp": "SmokeS2.png","w": 17,"x": 72,"handle y":4},
+      {"bmp": "SmokeS2.png","w": 5,"x": 89,"handle y":4},
+      {"bmp": "SmokeS2.png","w": 17,"x": 94,"handle y":4},
+      {"bmp": "SmokeS2.png","w": 5,"x": 111,"handle y":4},
+      {"bmp": "SmokeS3.png","count": 4,"w": 18,"handle y":4},
+      {"bmp": "SmokeS3.png","w": 17,"x": 72,"handle y":4},
+      {"bmp": "SmokeS3.png","w": 5,"x": 89,"handle y":4},
+      {"bmp": "SmokeS3.png","w": 17,"x": 94,"handle y":4},
+      {"bmp": "SmokeS3.png","w": 5,"x": 111,"handle y":4},
+      {"bmp": "SmokeS4.png","count": 4,"w": 18,"handle y":4},
+      {"bmp": "SmokeS4.png","w": 17,"x": 72,"handle y":4},
+      {"bmp": "SmokeS4.png","w": 5,"x": 89,"handle y":4},
+      {"bmp": "SmokeS4.png","w": 17,"x": 94,"handle y":4},
+      {"bmp": "SmokeS4.png","w": 5,"x": 111,"handle y":4}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  {
+    "id": "$ITPYK_ANI_SML",
+    "type": "animation",
+    "frames": [
+      {"bmp": "smokesL1.png","count": 4,"w": 20,"handle y":4},
+      {"bmp": "smokesL1.png","w": 17,"x": 80,"handle y":4},
+      {"bmp": "smokesL1.png","w": 5,"x": 97,"handle y":4},
+      {"bmp": "smokesL1.png","w": 17,"x": 102,"handle y":4},
+      {"bmp": "smokesL1.png","w": 5,"x": 119,"handle y":4},
+      {"bmp": "smokesL2.png","count": 4,"w": 20,"handle y":4},
+      {"bmp": "smokesL2.png","w": 17,"x": 80,"handle y":4},
+      {"bmp": "smokesL2.png","w": 5,"x": 97,"handle y":4},
+      {"bmp": "smokesL2.png","w": 17,"x": 102,"handle y":4},
+      {"bmp": "smokesL2.png","w": 5,"x": 119,"handle y":4},
+      {"bmp": "smokesL3.png","count": 4,"w": 20,"handle y":4},
+      {"bmp": "smokesL3.png","w": 17,"x": 80,"handle y":4},
+      {"bmp": "smokesL3.png","w": 5,"x": 97,"handle y":4},
+      {"bmp": "smokesL3.png","w": 17,"x": 102,"handle y":4},
+      {"bmp": "smokesL3.png","w": 5,"x": 119,"handle y":4},
+      {"bmp": "smokesL4.png","count": 4,"w": 20,"handle y":4},
+      {"bmp": "smokesL4.png","w": 17,"x": 80,"handle y":4},
+      {"bmp": "smokesL4.png","w": 5,"x": 97,"handle y":4},
+      {"bmp": "smokesL4.png","w": 17,"x": 102,"handle y":4},
+      {"bmp": "smokesL4.png","w": 5,"x": 119,"handle y":4}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  }
+]

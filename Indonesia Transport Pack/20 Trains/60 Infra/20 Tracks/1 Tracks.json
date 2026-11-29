@@ -1,0 +1,259 @@
+[
+  {
+    "id": "$ITPYK_TEMPRAIL00",
+    "type": "template",
+    "category": "$ITPYK_CAT_TRW01",
+    "template": ["$ITPYK_TEMP_GAUGE"],
+    "allow transfer": false,
+    "allow bus": false,
+    "connectable": true,
+    "auto join": false,
+    "draw ground": true,
+    "monthly price": 50,
+    "bridge price": 5000,
+    "speed":2.8,
+    "overrunnable": false,
+    "price": 500,
+    "level": 10,
+    "pile distant": 3,
+    "map color": { "r": 51, "g": 51, "b": 51 },
+    "frames per bridge": 16,
+    "bridge height":12,
+    "max level":16,
+    "bridge frames": [
+      {"bmp": "JembatanRel1.png","count": 16,"h": 48,"w": 32},
+      {"bmp": "JembatanRel2.png","count": 16,"h": 48,"w": 32},
+      {"bmp": "JembatanRel3.png","count": 16,"h": 48,"w": 32},
+      {"bmp": "JembatanRel4.png","count": 16,"h": 48,"w": 32},
+      {"bmp": "JembatanRel5.png","count": 16,"h": 48,"w": 32},
+      {"bmp": "JembatanRel6.png","count": 16,"h": 48,"w": 32},
+      {"bmp": "JembatanRel7.png","count": 16,"h": 48,"w": 32},
+      {"bmp": "JembatanRel8.png","count": 16,"h": 48,"w": 32}
+    ],
+    "tunnel frames": [
+      {"bmp": "Terowongan.png","h": 19,"handle y": 7,"w": 16,"x": 0},
+      {"bmp": "Terowongan.png","h": 19,"handle y": 7,"handle x": -16,"w": 16,"x": 16},
+      {"bmp": "Terowongan.png","h": 19,"handle y": 7,"w": 16,"x": 32},
+      {"bmp": "Terowongan.png","h": 19,"handle y": 7,"handle x": -16,"w": 16,"x": 48}
+    ],
+    "slope frames": [{ "bmp": "tanjakanrel.png", "w": 32, "h": 33, "count": 4 }]
+  },
+  
+  {
+    "id": "$ITPYK_RAILDIA",
+    "type": "road",
+    "category": "$cat_hidden00",
+    "author": "Kiki012",
+    "frames": [
+      {
+        "bmp": "RelKereta_DIA.png",
+        "count": 16,
+        "h": 16,
+        "w": 32
+      }
+    ],
+    "template": "$ITPYK_TEMPRAIL00",
+    "allow diagonal": true
+  },
+  
+  {
+    "id": "$ITPYK_RAIL",
+    "type": "road",
+    "category": "$cat_hidden00",
+    "author": "Kiki012",
+    "frames": [
+      {
+        "bmp": "RelKereta.png",
+        "count": 16,
+        "h": 16,
+        "w": 32
+      }
+    ],
+    "deco": {
+      "draft": "$ITPYK_RACO_TLAA01",
+      "step": 3
+    },
+    "template": "$ITPYK_TEMPRAIL00",
+    "diagonal road": "$ITPYK_RAILDIA"
+  },
+  {
+    "id": "$ITPYK_RAIL_EDL",
+    "type": "road",
+    "category": "$cat_hidden00",
+    "author": "Kiki012",
+    "frames": [
+      {
+        "bmp": "RelKereta_EDL.png",
+        "count": 16,
+        "h": 16,
+        "w": 32
+      }
+    ],
+    "deco": {
+      "draft": "$ITPYK_RACO_TLAA01",
+      "step": 3
+    },
+    "template": "$ITPYK_TEMPRAIL00",
+    "diagonal road": "$ITPYK_RAILDIA"
+  },
+  
+  {
+    "id": "$ITPYK_RAIL_TOOL00",
+    "type": "tool group",
+    "category": "$ITPYK_CAT_TRW01",
+    "drafts": [
+      "$ITPYK_RAIL",
+      "$ITPYK_RAIL_EDL"
+    ]
+  },
+  
+  {
+    "id": "$ITPYK_RAILDIA_ONE",
+    "type": "road",
+    "category": "$cat_hidden00",
+    "author": "Kiki012",
+    "frames": [
+      {
+        "bmp": "RelKereta_DIA.png",
+        "count": 16,
+        "h": 16,
+        "w": 32,
+        "copies": 3
+      }
+    ],
+    "template": "$ITPYK_TEMPRAIL00",
+    "allow diagonal": true,
+    "one way": true
+  },
+  
+  {
+    "id": "$ITPYK_RAIL_ONE",
+    "type": "road",
+    "category": "$cat_hidden00",
+    "frames": [
+      {
+        "bmp": "RelKereta.png",
+        "count": 16,
+        "h": 16,
+        "w": 32,
+        "copies": 3
+      }
+    ],
+    "deco": {
+      "draft": "$ITPYK_RACO_TLAA01",
+      "step": 3
+    },
+    "template": "$ITPYK_TEMPRAIL00",
+    "diagonal road": "$ITPYK_RAILDIA_ONE",
+    "one way": true
+  },
+  {
+    "id": "$ITPYK_RAIL_EDL_ONE",
+    "type": "road",
+    "category": "$cat_hidden00",
+    "frames": [
+      {
+        "bmp": "RelKereta_EDL.png",
+        "count": 16,
+        "h": 16,
+        "w": 32,
+        "copies": 3
+      }
+    ],
+    "deco": {
+      "draft": "$ITPYK_RACO_TLAA01",
+      "step": 3
+    },
+    "template": "$ITPYK_TEMPRAIL00",
+    "diagonal road": "$ITPYK_RAILDIA_ONE",
+    "one way": true
+  },
+  
+  {
+    "id": "$ITPYK_RAIL_ONE_TOOL00",
+    "type": "tool group",
+    "category": "$ITPYK_CAT_TRW01",
+    "drafts": [
+      "$ITPYK_RAIL_ONE",
+      "$ITPYK_RAIL_EDL_ONE"
+    ]
+  },
+  
+  {
+    "id": "$ITPYK_RAILBALEDIA",
+    "type": "road",
+    "category": "$cat_hidden00",
+    "author": "Kiki012",
+    "frames": [
+      {
+        "bmp": "RelKereta_bale_DIA.png",
+        "count": 16,
+        "h": 16,
+        "w": 32
+      }
+    ],
+    "meta": {"tags": {"railway": {"levels": [3]}}},
+    "template": "$ITPYK_TEMPRAIL00",
+    "speed":1.6,
+    "allow diagonal": true
+  },
+  
+  {
+    "id": "$ITPYK_RAILBALE",
+    "type": "road",
+    "category": "$ITPYK_CAT_TRW01",
+    "author": "Kiki012",
+    "frames": [
+      {
+        "bmp": "RelKereta_bale.png",
+        "count": 16,
+        "h": 16,
+        "w": 32
+      }
+    ],
+    "deco": {
+      "draft": "$ITPYK_RACO_TLAA01",
+      "step": 3
+    },
+    "meta": {"tags": {"railway": {"levels": [3]}}},
+    "template": "$ITPYK_TEMPRAIL00",
+    "speed":1.6,
+    "diagonal road": "$ITPYK_RAILBALEDIA"
+  },
+  
+  {
+    "id": "$ITPYK_RAIL_ONELANE",
+    "type": "road",
+    "frames": [
+      { "bmp": "RailsONE.png", "y":0, "w": 32, "h": 15, "count": 16 },
+      { "bmp": "RailsONE.png", "y":15, "w": 32, "h": 15, "count": 16 },
+      { "bmp": "RailsONE.png", "y":30, "w": 32, "h": 15, "count": 16 },
+      { "bmp": "RailsONE.png", "y":45, "w": 32, "h": 15, "count": 16 }
+    ],
+    "dirs": [0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 2, 2, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 2, 0, 0, 0, 3, 3, 8, 8, 8, 8, 2, 0, 1, 1, 6, 3, 6, 3, 3, 5, 2, 5, 0, 8, 1, 8, 10, 10, 9, 1, 6, 6, 6, 6, 10, 10, 9, 3],
+    "template": "$ITPYK_TEMPRAIL00",
+    "one way": true
+  }
+]
+ "speed":1.6,
+    "diagonal road": "$ITPYK_RAILBALEDIA"
+  },
+  
+  {
+    "id": "$ITPYK_RAIL_ONELANE",
+    "type": "road",
+    "title id":"draft_rail_one_title",
+    "text id":"draft_rail_one_text",
+    "frames": [
+      { "bmp": "RailsONE.png", "y":0, "w": 32, "h": 15, "count": 16 },
+      { "bmp": "RailsONE.png", "y":15, "w": 32, "h": 15, "count": 16 },
+      { "bmp": "RailsONE.png", "y":30, "w": 32, "h": 15, "count": 16 },
+      { "bmp": "RailsONE.png", "y":45, "w": 32, "h": 15, "count": 16 }
+    ],
+    "dirs": [0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 2, 2, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 2, 0, 0, 0, 3, 3, 8, 8, 8, 8, 2, 0, 1, 1, 6, 3, 6, 3, 3, 5, 2, 5, 0, 8, 1, 8, 10, 10, 9, 1, 6, 6, 6, 6, 10, 10, 9, 3],
+    "template": "$ITPYK_TEMPRAIL00",
+    "one way": true
+  }
+]
+
+]

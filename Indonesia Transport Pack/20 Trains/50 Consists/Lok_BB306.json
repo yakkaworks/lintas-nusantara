@@ -1,0 +1,12 @@
+[
+  {
+    "id": "$ITPYK_TRBB306_FED",
+    "type": "train car",
+    "template": ["$ITPYK_TEMP_TRN01","$ITPYK_TEMP_MTSP"],
+    "speed": 1.5,
+    "frames": [
+      {"x":0,"y":0,"w":0,"h":0,"count":4}
+    ],
+    "tail": ["$ITPYK_TR_BB306", "$car_null00", "$ITPYK_TR_K3L50", "$car_null00", "$ITPYK_TR_K3L50"]
+  }
+]

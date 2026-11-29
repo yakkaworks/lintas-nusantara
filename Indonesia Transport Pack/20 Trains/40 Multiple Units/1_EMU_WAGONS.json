@@ -1,0 +1,412 @@
+[
+  //KRL E205 CAB
+  {
+    "id": "$ITPYK_TR_KRLTA205C",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_E205C_LOK.png","count": 2,"w": 20,"x":40},
+      {"bmp": "KRL_E205C_LOK.png","count": 2,"w": 20},
+      {"bmp": "KRL_E205C_LOK.png","w": 17,"x": 102},
+      {"bmp": "KRL_E205C_LOK.png","w": 5,"x": 119,"handle x":-3},
+      {"bmp": "KRL_E205C_LOK.png","w": 17,"x": 80},
+      {"bmp": "KRL_E205C_LOK.png","w": 5,"x": 97,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KRLT","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_KRLTA205N",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_E205N_LOK.png","count": 2,"w": 20,"x":40},
+      {"bmp": "KRL_E205N_LOK.png","count": 2,"w": 20},
+      {"bmp": "KRL_E205N_LOK.png","w": 17,"x": 102},
+      {"bmp": "KRL_E205N_LOK.png","w": 5,"x": 119,"handle x":-3},
+      {"bmp": "KRL_E205N_LOK.png","w": 17,"x": 80},
+      {"bmp": "KRL_E205N_LOK.png","w": 5,"x": 97,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KRLT","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  //KRL E203 CAB 
+  {
+    "id": "$ITPYK_TR_KRLTA203C",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_E203C_LOK.png","count": 2,"w": 20, "x":40},
+      {"bmp": "KRL_E203C_LOK.png","count": 2,"w": 20},
+      {"bmp": "KRL_E203C_LOK.png","w": 17,"x": 102},
+      {"bmp": "KRL_E203C_LOK.png","w": 5,"x": 119,"handle x":-3},
+      {"bmp": "KRL_E203C_LOK.png","w": 17,"x": 80},
+      {"bmp": "KRL_E203C_LOK.png","w": 5,"x": 97,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KRLT","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_KRLTA203N",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_E203N_LOK.png","count": 2,"w": 20, "x":40},
+      {"bmp": "KRL_E203N_LOK.png","count": 2,"w": 20},
+      {"bmp": "KRL_E203N_LOK.png","w": 17,"x": 102},
+      {"bmp": "KRL_E203N_LOK.png","w": 5,"x": 119,"handle x":-3},
+      {"bmp": "KRL_E203N_LOK.png","w": 17,"x": 80},
+      {"bmp": "KRL_E203N_LOK.png","w": 5,"x": 97,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KRLT","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  //KRL T8000 CAB 
+  {
+    "id": "$ITPYK_TR_KRLTA8000C",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_T8000C_LOK.png","count": 2,"w": 20,"x":40},
+      {"bmp": "KRL_T8000C_LOK.png","count": 2,"w": 20},
+      {"bmp": "KRL_T8000C_LOK.png","w": 17,"x": 102},
+      {"bmp": "KRL_T8000C_LOK.png","w": 5,"x": 119,"handle x":-3},
+      {"bmp": "KRL_T8000C_LOK.png","w": 17,"x": 80},
+      {"bmp": "KRL_T8000C_LOK.png","w": 5,"x": 97,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KRLT","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_KRLTA8000N",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_T8000N_LOK.png","count": 2,"w": 20,"x":40},
+      {"bmp": "KRL_T8000N_LOK.png","count": 2,"w": 20},
+      {"bmp": "KRL_T8000N_LOK.png","w": 17,"x": 102},
+      {"bmp": "KRL_T8000N_LOK.png","w": 5,"x": 119,"handle x":-3},
+      {"bmp": "KRL_T8000N_LOK.png","w": 17,"x": 80},
+      {"bmp": "KRL_T8000N_LOK.png","w": 5,"x": 97,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KRLT","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  //KRL E205 wagons
+  {
+    "id": "$ITPYK_TR_KRLGE205C",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_E205C_GER.png","count": 4,"w": 20},
+      {"bmp": "KRL_E205C_GER.png","w": 17,"x": 80},
+      {"bmp": "KRL_E205C_GER.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KRL_E205C_GER.png","w": 17,"x": 102},
+      {"bmp": "KRL_E205C_GER.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KRLM","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_KRLGE205N",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_E205N_GER.png","count": 4,"w": 20},
+      {"bmp": "KRL_E205N_GER.png","w": 17,"x": 80},
+      {"bmp": "KRL_E205N_GER.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KRL_E205N_GER.png","w": 17,"x": 102},
+      {"bmp": "KRL_E205N_GER.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KRLM","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  //KRL wagon with pantograph
+  {
+    "id": "$ITPYK_TR_KRLGE205CP",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_E205C_GER_pan.png","count": 4,"w": 20},
+      {"bmp": "KRL_E205C_GER_pan.png","w": 17,"x": 80},
+      {"bmp": "KRL_E205C_GER_pan.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KRL_E205C_GER_pan.png","w": 17,"x": 102},
+      {"bmp": "KRL_E205C_GER_pan.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KRLM","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_KRLGE205NP",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_E205N_GER_pan.png","count": 4,"w": 20},
+      {"bmp": "KRL_E205N_GER_pan.png","w": 17,"x": 80},
+      {"bmp": "KRL_E205N_GER_pan.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KRL_E205N_GER_pan.png","w": 17,"x": 102},
+      {"bmp": "KRL_E205N_GER_pan.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KRLM","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  
+  // Kwf i9000 
+  {
+    "id": "$ITPYK_TR_KRLGEi9000",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_i9000_GER.png","count": 4,"w": 20},
+      {"bmp": "KRL_i9000_GER.png","w": 17,"x": 80},
+      {"bmp": "KRL_i9000_GER.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KRL_i9000_GER.png","w": 17,"x": 102},
+      {"bmp": "KRL_i9000_GER.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_ACHM","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_KRLGEi9000P",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_i9000_GERP.png","count": 4,"w": 20},
+      {"bmp": "KRL_i9000_GERP.png","w": 17,"x": 80},
+      {"bmp": "KRL_i9000_GERP.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KRL_i9000_GERP.png","w": 17,"x": 102},
+      {"bmp": "KRL_i9000_GERP.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_ACHM","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_KRLTAi9000",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_i9000_LOK.png","count": 2,"w": 20,"x":40},
+      {"bmp": "KRL_i9000_LOK.png","count": 2,"w": 20},
+      {"bmp": "KRL_i9000_LOK.png","w": 17,"x": 102},
+      {"bmp": "KRL_i9000_LOK.png","w": 5,"x": 119,"handle x":-3},
+      {"bmp": "KRL_i9000_LOK.png","w": 17,"x": 80},
+      {"bmp": "KRL_i9000_LOK.png","w": 5,"x": 97,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_ACHT","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  
+  // LRT
+  {
+    "id": "$ITPYK_TR_KRLGELRT",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_LRT_GER.png","count": 4,"w": 20},
+      {"bmp": "KRL_LRT_GER.png","w": 17,"x": 80},
+      {"bmp": "KRL_LRT_GER.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KRL_LRT_GER.png","w": 17,"x": 102},
+      {"bmp": "KRL_LRT_GER.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_ACHM","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_KRLGELRTP",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_LRT_GERP.png","count": 4,"w": 20},
+      {"bmp": "KRL_LRT_GERP.png","w": 17,"x": 80},
+      {"bmp": "KRL_LRT_GERP.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KRL_LRT_GERP.png","w": 17,"x": 102},
+      {"bmp": "KRL_LRT_GERP.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_ACHM","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_KRLTALRT",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_LRT_LOK.png","count": 2,"w": 20,"x":40},
+      {"bmp": "KRL_LRT_LOK.png","count": 2,"w": 20},
+      {"bmp": "KRL_LRT_LOK.png","w": 17,"x": 102},
+      {"bmp": "KRL_LRT_LOK.png","w": 5,"x": 119,"handle x":-3},
+      {"bmp": "KRL_LRT_LOK.png","w": 17,"x": 80},
+      {"bmp": "KRL_LRT_LOK.png","w": 5,"x": 97,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_ACHT","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  
+  //MRT
+  {
+    "id": "$ITPYK_TR_KRLGEMRT",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_MRT_GER.png","count": 4,"w": 20},
+      {"bmp": "KRL_MRT_GER.png","w": 17,"x": 80},
+      {"bmp": "KRL_MRT_GER.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KRL_MRT_GER.png","w": 17,"x": 102},
+      {"bmp": "KRL_MRT_GER.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_ACHM","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_KRLTAMRT",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_MRT_LOK.png","count": 2,"w": 20,"x":40},
+      {"bmp": "KRL_MRT_LOK.png","count": 2,"w": 20},
+      {"bmp": "KRL_MRT_LOK.png","w": 17,"x": 102},
+      {"bmp": "KRL_MRT_LOK.png","w": 5,"x": 119,"handle x":-3},
+      {"bmp": "KRL_MRT_LOK.png","w": 17,"x": 80},
+      {"bmp": "KRL_MRT_LOK.png","w": 5,"x": 97,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_ACHT","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  
+  // CLI 125
+  {
+    "id": "$ITPYK_TR_KRLGEC125",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_CLI125_GER.png","count": 4,"w": 20},
+      {"bmp": "KRL_CLI125_GER.png","w": 17,"x": 80},
+      {"bmp": "KRL_CLI125_GER.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KRL_CLI125_GER.png","w": 17,"x": 102},
+      {"bmp": "KRL_CLI125_GER.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_ACHM","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_KRLGEC125P",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_CLI125_GERP.png","count": 4,"w": 20},
+      {"bmp": "KRL_CLI125_GERP.png","w": 17,"x": 80},
+      {"bmp": "KRL_CLI125_GERP.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KRL_CLI125_GERP.png","w": 17,"x": 102},
+      {"bmp": "KRL_CLI125_GERP.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_ACHM","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_KRLTAC125",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_CLI125_LOK.png","count": 2,"w": 20,"x":40},
+      {"bmp": "KRL_CLI125_LOK.png","count": 2,"w": 20},
+      {"bmp": "KRL_CLI125_LOK.png","w": 17,"x": 102},
+      {"bmp": "KRL_CLI125_LOK.png","w": 5,"x": 119,"handle x":-3},
+      {"bmp": "KRL_CLI125_LOK.png","w": 17,"x": 80},
+      {"bmp": "KRL_CLI125_LOK.png","w": 5,"x": 97,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_ACHT","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  
+  //iE305
+  {
+    "id": "$ITPYK_TR_KRLTAE305",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_iE305_LOK.png","count": 2,"w": 20,"x":40},
+      {"bmp": "KRL_iE305_LOK.png","count": 2,"w": 20},
+      {"bmp": "KRL_iE305_LOK.png","w": 17,"x": 102},
+      {"bmp": "KRL_iE305_LOK.png","w": 5,"x": 119,"handle x":-3},
+      {"bmp": "KRL_iE305_LOK.png","w": 17,"x": 80},
+      {"bmp": "KRL_iE305_LOK.png","w": 5,"x": 97,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KRLT","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_KRLGEE305",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_iE305_GER.png","count": 4,"w": 20},
+      {"bmp": "KRL_iE305_GER.png","w": 17,"x": 80},
+      {"bmp": "KRL_iE305_GER.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KRL_iE305_GER.png","w": 17,"x": 102},
+      {"bmp": "KRL_iE305_GER.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KRLM","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_KRLGEE305P",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KRL_iE305_GERP.png","count": 4,"w": 20},
+      {"bmp": "KRL_iE305_GERP.png","w": 17,"x": 80},
+      {"bmp": "KRL_iE305_GERP.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KRL_iE305_GERP.png","w": 17,"x": 102},
+      {"bmp": "KRL_iE305_GERP.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KRLM","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "$ITPYK_TEMP_DC00",
+    "type": "template",
+    "category": "$ITPYK_CAT_TRD01",
+    "price": 100,
+    "power": 0,"water": 0,
+    "width": 1,"height": 1,
+    "rotation aware": true,
+    "draw ground": true,
+    "needs road": false,
+    "removable": true
+  },
+  {
+    "id": "$ITPYK_INFDEC_PPKA",
+    "type": "decoration",
+    "frames": [
+      {"bmp": "Bangunan_PPKA.png","w": 32,"h": 24,"count": 4}
+    ],
+    "template": "$ITPYK_TEMP_DC00"
+  },
+  {
+    "id": "$ITPYK_INFDEC_POLE01",
+    "type": "fence",
+    "template": "$ITPYK_TEMP_DC00",
+    "frames": [
+      {"bmp": "Pagar_PPKA_1.png","w": 16,"count": 2,"handle y": 8}
+    ]
+  },
+  {
+    "id": "$ITPYK_INFDEC_POLE02",
+    "type": "fence",
+    "template": "$ITPYK_TEMP_DC00",
+    "frames": [
+      {"bmp": "Pagar_PPKA_2.png","w": 16,"count": 2,"handle y": 8}
+    ]
+  },
+  {
+    "id": "$ITPYK_INFDEC_KABREL",
+    "type": "fence",
+    "template": "$ITPYK_TEMP_DC00",
+    "frames": [
+      {"bmp": "Kabel_Rel.png","w": 17,"count": 2,"handle y": 8}
+    ]
+  }
+]
+pkaf_title",
+    "text id": "draft_deco_ppkaf_text"
+  },
+  {
+    "id": "$ITPYK_INFDEC_KABREL",
+    "type": "fence",
+    "template": "$ITPYK_TEMP_DC00",
+    "frames": [
+      {"bmp": "Kabel_Rel.png","w": 17,"count": 2,"handle y": 8}
+    ],
+    "title id": "draft_deco_kabrel_title",
+    "text id": "draft_deco_kabrel_text"
+  }
+]

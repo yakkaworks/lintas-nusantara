@@ -1,0 +1,25 @@
+[
+  {
+    "id": "$ITPYK_ROAD_DIRT_TRACK",
+    "old id":"$K012ITP_ROAD_DIRT_TRACK",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "speed": 1.0,
+    "price": 32,
+    "level": 1,
+    "connectable": false,
+    "preview frames": [
+      {"bmp": "Ikon/Dirt_full.png"}
+    ],
+    "frames": [
+      {"bmp": "road_dirt.png","count": 16,"w": 32}
+    ]
+  }
+]
+
+    "frames": [
+      {"bmp": "road_dirt.png","count": 16,"w": 32}
+    ]
+  }
+]

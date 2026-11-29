@@ -1,0 +1,45 @@
+[
+  {"id":"$ITPYK_RACO_JNG01","type":"animation","frames":[{"bmp":"DP_JNG.png","x":0,"w":32,"handle y":23}]},
+  {"id":"$ITPYK_RACO_JNG02","type":"animation","frames":[{"bmp":"DP_JNG.png","x":32,"w":16,"handle y":31}]},
+  {"id":"$ITPYK_RACO_JNG03","type":"animation","frames":[{"bmp":"DP_JNG.png","x":64,"w":32,"handle y":31}]},
+  {"id":"$ITPYK_RACO_JNG04","type":"animation","frames":[{"bmp":"DP_JNG.png","x":96,"w":32,"handle y":31}]},
+  {"id":"$ITPYK_RACO_JNG05","type":"animation","frames":[{"bmp":"DP_JNG.png","x":128,"w":32,"handle y":31}]},
+  
+  {
+    "id":"$ITPYK_RACO_DEPO_JTN01",
+    "type":"road decoration",
+    "title id":"draft_ITPYK_STR_RWDCJND_title",
+    "text id":"draft_ITPYK_STR_RWDCJND_text",
+    "template":"$ITPYK_TEMP_RDD00",
+    "category":"$ITPYK_CAT_RWD01",
+    "animation":[{"id":"$ITPYK_RACO_JNG01"},{"id":"$ITPYK_RACO_JNG01"}],
+    "animation fg":[{"id":"$ITPYK_RACO_JNG03"},{"id":"$ITPYK_RACO_JNG02"}]
+  },
+  {
+    "id":"$ITPYK_RACO_DEPO_JTN02",
+    "type":"road decoration",
+    "title id":"draft_ITPYK_STR_RWDCJND_title",
+    "text id":"draft_ITPYK_STR_RWDCJND_text",
+    "template":"$ITPYK_TEMP_RDD00",
+    "category":"$ITPYK_CAT_RWD01",
+    "animation":[{"id":"$ITPYK_RACO_JNG01"},{"id":"$ITPYK_RACO_JNG01"}],
+    "animation fg":[{"id":"$ITPYK_RACO_JNG05"},{"id":"$ITPYK_RACO_JNG04"}]
+  }
+] 1], [], [0, 1], [0], [], [0], [1], [], [1], [], [], [], [1], []]
+  },
+  {
+    "id": "$ITPYK_RACO_DEPO_JTN02",
+    "type": "road decoration",
+    "title id": "draft_stat_jatinegara_title",
+    "text id": "draft_stat_jatinegara_text",
+    "template": "$ITPYK_TEMP_RD00",
+    "min dirs": 2,
+    "max dirs": 2,
+    "speed": 0.5,
+    "line tool": true,
+    "animation": [{ "id": "$ITPYK_RACO_JNG01" }, { "id": "$ITPYK_RACO_JNG01" }],
+    "frame animation indices": [[0, 1], [0, 1], [1], [], [0], [0], [], [], [0, 1], [], [1], [1], [], [0], [], []],
+    "animation fg": [{ "id": "$ITPYK_RACO_JNG05" }, { "id": "$ITPYK_RACO_JNG04" }],
+    "frame animation fg indices": [[0, 1], [0], [0, 1], [], [0, 1], [0], [], [0], [1], [], [1], [], [], [], [1], []]
+  }
+]

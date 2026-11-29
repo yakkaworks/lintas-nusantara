@@ -1,0 +1,24 @@
+[
+  { "id": "$ITPYK_ANAR_DA01", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 0, "y":0, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DA02", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 32, "y":0, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DA03", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 64, "y":0, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DA04", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 96, "y":0, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DA05", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 128, "y":0, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DA06", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 160, "y":0, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  
+  { "id": "$ITPYK_ANAR_DB01", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 0, "y":15, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DB02", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 32, "y":15, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DB03", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 64, "y":15, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DB04", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 96, "y":15, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DB05", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 160, "y":15, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DB06", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 128, "y":15, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  
+  { "id": "$ITPYK_ANAR_DC01", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 0, "y":30, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DC02", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 32, "y":30, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DC03", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 64, "y":30, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DC04", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 96, "y":30, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  
+  { "id": "$ITPYK_ANAR_DD01", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 0, "y":45, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DD02", "type": "animation", "frames": [{ "bmp": "doublemain.png", "x": 32, "y":45, "w": 32, "h":15, "handle y": 7, "handle x": 0 }] }
+  
+]

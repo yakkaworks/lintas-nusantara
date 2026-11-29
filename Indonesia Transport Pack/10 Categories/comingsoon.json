@@ -1,0 +1,83 @@
+[
+  {
+    "id":"$ITPYK_TOL_CMS00",
+    "type":"tool",
+    "category":"$ITPYK_CAT_RWD01",
+    "preview frames":[{"bmp":"CATCMS.png"}],
+    "title id":"draft_ITPYK_STR_TOLCMS_title",
+    "text id":"draft_ITPYK_STR_TOKCMS_text",
+    "once":true
+  },
+  {
+    "id":"$ITPYK_TOL_CMS01",
+    "type":"tool",
+    "category":"$ITPYK_CAT_PLA02",
+    "preview frames":[{"bmp":"CATCMS.png"}],
+    "title id":"draft_ITPYK_STR_TOLCMS_title",
+    "text id":"draft_ITPYK_STR_TOKCMS_text",
+    "once":true
+  },
+  {
+    "id":"$ITPYK_TOL_CMS02",
+    "type":"tool",
+    "category":"$ITPYK_CAT_PLC01",
+    "preview frames":[{"bmp":"CATCMS.png"}],
+    "title id":"draft_ITPYK_STR_TOLCMS_title",
+    "text id":"draft_ITPYK_STR_TOKCMS_text",
+    "once":true
+  },
+  {
+    "id":"$ITPYK_TOL_CMS03",
+    "type":"tool",
+    "category":"$ITPYK_CAT_ATR01",
+    "preview frames":[{"bmp":"CATCMS.png"}],
+    "title id":"draft_ITPYK_STR_TOLCMS_title",
+    "text id":"draft_ITPYK_STR_TOKCMS_text",
+    "once":true
+  },
+  {
+    "id":"$ITPYK_TOL_CMS04",
+    "type":"tool",
+    "category":"$ITPYK_CAT_ATR02",
+    "preview frames":[{"bmp":"CATCMS.png"}],
+    "title id":"draft_ITPYK_STR_TOLCMS_title",
+    "text id":"draft_ITPYK_STR_TOKCMS_text",
+    "once":true
+  },
+  {
+    "id":"$ITPYK_TOL_CMS05",
+    "type":"tool",
+    "category":"$ITPYK_CAT_BSD01",
+    "preview frames":[{"bmp":"CATCMS.png"}],
+    "title id":"draft_ITPYK_STR_TOLCMS_title",
+    "text id":"draft_ITPYK_STR_TOKCMS_text",
+    "once":true
+  },
+  {
+    "id":"$ITPYK_TOL_CMS06",
+    "type":"tool",
+    "category":"$ITPYK_CAT_BSM01",
+    "preview frames":[{"bmp":"CATCMS.png"}],
+    "title id":"draft_ITPYK_STR_TOLCMS_title",
+    "text id":"draft_ITPYK_STR_TOKCMS_text",
+    "once":true
+  },
+  {
+    "id":"$ITPYK_TOL_CMS07",
+    "type":"tool",
+    "category":"$ITPYK_CAT_ARD01",
+    "preview frames":[{"bmp":"CATCMS.png"}],
+    "title id":"draft_ITPYK_STR_TOLCMS_title",
+    "text id":"draft_ITPYK_STR_TOKCMS_text",
+    "once":true
+  },
+  {
+    "id":"$ITPYK_TOL_CMS08",
+    "type":"tool",
+    "category":"$ITPYK_CAT_ARD02",
+    "preview frames":[{"bmp":"CATCMS.png"}],
+    "title id":"draft_ITPYK_STR_TOLCMS_title",
+    "text id":"draft_ITPYK_STR_TOKCMS_text",
+    "once":true
+  }
+]

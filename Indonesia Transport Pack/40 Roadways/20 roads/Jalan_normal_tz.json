@@ -1,0 +1,69 @@
+[
+  {
+    "id": "$ITPYK_ROAD_TT_PROV_TOOL00",
+    "type": "tool group",
+    "category": "$ITPYK_CAT_LRD01",
+    "drafts": [
+      "$ITPYK_ROAD_PROV",
+      "$ITPYK_ROAD_TT_PROV",
+      "$ITPYK_ROAD_TT_PROVL"
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_TT_NAT_TOOL00",
+    "type": "tool group",
+    "category": "$ITPYK_CAT_LRD01",
+    "drafts": [
+      "$ITPYK_ROAD_NAT",
+      "$ITPYK_ROAD_TT_NAT",
+      "$ITPYK_ROAD_TT_NATL"
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_TT_PROV_ONE_TOOL00",
+    "type": "tool group",
+    "category": "$ITPYK_CAT_LRD01",
+    "drafts": [
+      "$ITPYK_ROAD_PROV_ONE",
+      "$ITPYK_ROAD_TT_PROV_ONE"
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_TT_NAT_ONE_TOOL00",
+    "type": "tool group",
+    "category": "$ITPYK_CAT_LRD01",
+    "drafts": [
+      "$ITPYK_ROAD_NAT_ONE",
+      "$ITPYK_ROAD_TT_NAT_ONE"
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_TT_BUSW_TOOL00",
+    "type": "tool group",
+    "category": "$ITPYK_CAT_LRD01",
+    "drafts": [
+      "$ITPYK_ROAD_BUSW",
+      "$ITPYK_ROAD_TT_BUSW"
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_TT_BUSY_TOOL00",
+    "type": "tool group",
+    "category": "$ITPYK_CAT_LRD01",
+    "drafts": [
+      "$ITPYK_ROAD_BUSY",
+      "$ITPYK_ROAD_TT_BUSY"
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_Blank_TOOL00",
+    "type": "tool group",
+    "category": "$ITPYK_CAT_LRD01",
+    "drafts": [
+      "$ITPYK_ROAD_Blank",
+      "$ITPYK_ROAD_TT_Blank"
+    ]
+  }
+]]
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id":"$ITPYK_TEMP_TYRD00",
+    "type":"template",
+    "category": "$ITPYK_CAT_TRY01",
+    "template": ["$ITPYK_TEMP_GAUGE","$ITPYK_TEMP_RD00"],
+    "title id":"draft_ITPYK_STR_TRYD_title",
+    "text id":"draft_ITPYK_STR_TRYD_text",
+    "price":500,
+    "speed":0,
+    "min dirs": 2,
+    "max dirs": 2,
+    "frame animation indices": [[0, 1], [0, 1], [1], [1], [0], [0], [], [], [0, 1], [0, 1], [1], [1], [0], [0], [], []]
+  },
+  {
+    "id":"$ITPYK_TEMP_TY00",
+    "type":"template",
+    "template":["$ITPYK_TEMP_RD00"],
+    "draw ground":true,
+    "category":"$ITPYK_CAT_TRY01",
+    "width": 1,"height": 1,
+    "frames": [
+      {"steal":"$ITPYK_RAIL","frame":5,"w":32},
+      {"steal":"$ITPYK_RAIL","frame":10,"w":32},
+      {"steal":"$ITPYK_RAIL","frame":5,"w":32},
+      {"steal":"$ITPYK_RAIL","frame":10,"w":32}
+    ]
+  },
+  {
+    "id":"$ITPYK_TEMP_TYGER00",
+    "type":"template",
+    "template":["$ITPYK_TEMP_TY00"],
+    "title id":"draft_ITPYK_STR_TRYDW_title",
+    "text id":"draft_ITPYK_STR_TRYDW_text"
+  },
+  {
+    "id":"$ITPYK_TEMP_TYDMU00",
+    "type":"template",
+    "template":["$ITPYK_TEMP_TY00"],
+    "title id":"draft_ITPYK_STR_TRYDD_title",
+    "text id":"draft_ITPYK_STR_TRYDD_text"
+  },
+  {
+    "id":"$ITPYK_TEMP_TYEMU00",
+    "type":"template",
+    "template":["$ITPYK_TEMP_TY00"],
+    "title id":"draft_ITPYK_STR_TRYDE_title",
+    "text id":"draft_ITPYK_STR_TRYDE_text"
+  },
+  {
+    "id":"$ITPYK_TEMP_TYLOKO00",
+    "type":"template",
+    "template":["$ITPYK_TEMP_TY00"],
+    "title id":"draft_ITPYK_STR_TRYDL_title",
+    "text id":"draft_ITPYK_STR_TRYDL_text"
+  }
+]]

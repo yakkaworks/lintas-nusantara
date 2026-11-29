@@ -1,0 +1,35 @@
+[
+  {
+    "id": "$ITPYK_TEMP_ROAD00",
+    "type": "template",
+    "category": "$ITPYK_CAT_LRD01",
+    "author": "Kiki012",
+    "pile distant": 2,
+    "price factor": 0,
+    "bridge price": 2500,
+    "traffic lights":[{"x":512,"y":32,"w":32,"h":32,"count":4}],
+    "bridge frames": [{ "bmp": "Jembatan_1.png", "count": 16, "h": 34, "w": 32 }],
+    "frames per bridge": 16,
+    "tunnel frames": [
+      {"x": 512, "y": 957, "w": 16, "h": 19, "handle y": 7, "offset x": 3072, "offset y": 1024},
+      {"x": 528, "y": 957, "w": 16, "h": 19, "handle x": -16, "handle y": 7, "offset x": 3072, "offset y": 1024},
+      {"x": 544, "y": 957, "w": 16, "h": 19, "handle y": 7, "offset x": 3072, "offset y": 1024},
+      {"x": 560, "y": 957, "w": 16, "h": 19, "handle x": -16, "handle y": 7, "offset x": 3072, "offset y": 1024},
+      {"x": 512, "y": 911, "w": 32, "h": 27, "count": 8, "offset x": 3072, "offset y": 1024}
+    ],
+    "green phase": 4000,
+    "yellow phase": 500,
+    "draw ground": true
+  },
+  {
+    "id":"$ITPYK_TEMP_RAMBU00",
+    "type":"template",
+    "category": "$ITPYK_CAT_DRD01",
+    "price": 25,
+    "min dirs": 2,
+    "max dirs": 2,
+    "symmetric dirs": true
+  }
+]
+  }
+]

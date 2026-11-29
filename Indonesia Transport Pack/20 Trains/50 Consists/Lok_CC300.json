@@ -1,0 +1,12 @@
+[
+  {
+    "id": "$ITPYK_TRCC300_KLB",
+    "type": "train car",
+    "template": ["$ITPYK_TEMP_TRN01","$ITPYK_TEMP_MTLP"],
+    "speed": 2.4,
+    "frames": [
+      {"x":0,"y":0,"w":0,"h":0,"count":4}
+    ],
+    "tail": ["$ITPYK_TR_CC300", "$car_null00", "$ITPYK_TR_K3KAP", "$car_null00", "$ITPYK_TR_K3KAP", "$car_null00", "$ITPYK_TR_K3KAP", "$car_null00", "$ITPYK_TR_K3KAP", "$car_null00", "$ITPYK_TR_K3KAP", "$car_null00", "$ITPYK_TR_K3KAP"]
+  }
+]

@@ -1,0 +1,186 @@
+[
+  {
+    "id": "$ITPYK_TEMP_STP00",
+    "type": "template",
+    "category": "$ITPYK_CAT_STA01",
+    "meta": {"tags": {"short_distance_passenger_train_station": {}}},
+    "price": 5000,
+    "monthly price":500,
+    "power": 0,"water": 0,
+    "influence passenger train": 128,
+    "frames per variant": 4,
+    "rotation aware": true,"draw ground": true,
+    "needs road": false
+  },
+  {
+    "id": "$ITPYK_STDC_OLD",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 1,"height": 1,
+    "frames": [
+      {"bmp": "Stasiun_Lama_1.png","count": 4,"w": 32},
+      {"bmp": "Stasiun_Lama_2.png","count": 4,"w": 32},
+      {"bmp": "Stasiun_Lama_3.png","count": 4,"w": 32},
+      {"bmp": "Stasiun_Lama_4.png","count": 4,"w": 32},
+      {"bmp": "Stasiun_Lama_5.png","count": 4,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_STDC_BTG00",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 1,"height": 1,
+    "frames": [
+      {"bmp": "Stasiun_Batang_utama.png","count": 4,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_STDC_BTG01",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 1,"height": 1,
+    "frames": [
+      {"bmp": "Stasiun_Batang_Gudang.png","count": 4,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_STDC_CPD00",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 1,"height": 1,
+    "frames": [
+      {"bmp": "Stasiun_Cipendeuy_Utama.png","count": 4,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_STDC_CPD01",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 1,"height": 1,
+    "frames": [
+      {"bmp": "Stasiun_Cipendeuy_Gudang.png","count": 4,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_STDC_GLM00",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 1,"height": 1,
+    "frames": [
+      {"bmp": "Stasiun_Glenmore_Utama.png","count": 4,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_STDC_KTK00",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 1,"height": 1,
+    "frames": [
+      {"bmp": "Stasiun_Kotok_WIP.png","count": 4,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_STDC_MLS00",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 1,"height": 1,
+    "frames": [
+      {"bmp": "Stasiun_Kotok_WIP.png","count": 4,"x":128,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_STDC_SDJ00",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 1,"height": 1,
+    "frames": [
+      {"bmp": "Stasiun_Sidoarjo_WIP.png","count": 8,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_ANI_STYGK00",
+    "type": "animation",
+    "light": true,"light switching": true,
+    "frames": [
+      {"bmp": "Yogyakarta_n.png"}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  {
+    "id": "$ITPYK_STDC_YGK00",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 2,"height": 2,
+    "frames": [
+      {"bmp": "Yogyakarta.png"}
+    ],
+    "animation": [
+      {"id": "$ITPYK_ANI_STYGK00","y":-30}
+    ]
+  },
+  
+  {
+    "id": "$ITPYK_STDC_MDN01",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 2,"height": 2,
+    "frames": [
+      {"bmp": "MEDAN.png","w": 64,"handle x": -2,"x": 0}
+    ],
+    "rotation aware":false,"hidden": true
+  },
+  {
+    "id": "$ITPYK_STDC_MDN02",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 2,"height": 2,
+    "frames": [
+      {"bmp": "MEDAN.png","w": 64,"handle x": -2,"x": 64}
+    ],
+    "rotation aware":false,"hidden": true
+  },
+  {
+    "id": "$ITPYK_STDC_MDN03",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 2,"height": 2,
+    "frames": [
+      {"bmp": "MEDAN.png","w": 64,"handle x": -2,"x": 128}
+    ],
+    "rotation aware":false,"hidden": true
+  },
+  {
+    "id": "$ITPYK_STDC_MDN04",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 2,"height": 2,
+    "frames": [
+      {"bmp": "MEDAN.png","w": 64,"handle x": -2,"x": 192}
+    ],
+    "rotation aware":false,"hidden": true
+  },
+  {
+    "id": "$ITPYK_STDC_MDN05",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width": 2,"height": 2,
+    "frames": [
+      {"bmp": "MEDAN.png","w": 64,"handle x": -2,"x": 256}
+    ],
+    "rotation aware":false,"hidden": true
+  },
+  {
+    "id": "$ITPYK_STDC_MDN00",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_STP00",
+    "width":2,"height":10,
+    "composition":[
+      {"id":"$ITPYK_STDC_MDN01","y":0,"x":0,"frame":0},
+      {"id":"$ITPYK_STDC_MDN02","y":2,"x":0,"frame":0},
+      {"id":"$ITPYK_STDC_MDN03","y":4,"x":0,"frame":0},
+      {"id":"$ITPYK_STDC_MDN04","y":6,"x":0,"frame":0},
+      {"id":"$ITPYK_STDC_MDN05","y":8,"x":0,"frame":0}
+    ]
+  }
+]

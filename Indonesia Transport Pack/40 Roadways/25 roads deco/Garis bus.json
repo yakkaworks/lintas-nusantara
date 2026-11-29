@@ -1,0 +1,42 @@
+[
+  {
+    "id": "$ITPYK_ANIROCO_MARKBUS00",
+    "type": "animation",
+    "frames": [
+      {
+        "bmp": "Garis Bus.png",
+        "w": 32,
+        "handle y": 8
+      }
+    ]
+  },
+  {
+    "id": "$ITPYK_ANIROCO_MARKBUS01",
+    "type": "animation",
+    "frames": [
+      {
+        "bmp": "Garis Bus.png",
+        "x": 32,
+        "w": 32,
+        "handle y": 8
+      }
+    ]
+  },
+  {
+    "id": "$ITPYK_ROCO_BUS00",
+    "old id":"$K012ITP_ROCO_BUS00",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_RAMBU00",
+    "animation": [
+      {
+        "id": "$ITPYK_ANIROCO_MARKBUS00"
+      },
+      {
+        "id": "$ITPYK_ANIROCO_MARKBUS01"
+      }
+    ],
+    "frame animation indices": [[0, 1], [0, 1], [1], [1], [0], [0], [], [], [0, 1], [0, 1], [1], [1], [0], [0], [], []]
+  }
+] [1], [1], [0], [0], [], [], [0, 1], [0, 1], [1], [1], [0], [0], [], []]
+  }
+]

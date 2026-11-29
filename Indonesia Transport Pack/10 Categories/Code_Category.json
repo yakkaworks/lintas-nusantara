@@ -1,0 +1,269 @@
+[
+  {
+    "id": "$ITPYK_CAT_ROOT01",
+    "type": "category",
+    "category": "$cat_transport00",
+    "frames": [{"bmp": "CATROOT.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_TRA01",
+    "type": "category",
+    "category": "$ITPYK_CAT_ROOT01",
+    "frames": [{"bmp": "CATTR.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_BSS01",
+    "type": "category",
+    "category": "$ITPYK_CAT_ROOT01",
+    "frames": [{"bmp": "CATBUS.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_RDW01",
+    "type": "category",
+    "category": "$ITPYK_CAT_ROOT01",
+    "frames": [{"bmp": "CATRD.png"}]
+  },
+  
+  {
+    "id": "$ITPYK_CAT_RWD01",
+    "type": "category",
+    "category": "$ITPYK_CAT_TRA01",
+    "frames": [{"bmp": "CATDEP.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_STA01",
+    "type": "category",
+    "category": "$ITPYK_CAT_TRA01",
+    "frames": [{"bmp": "CATSTA.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_PLA01",
+    "type": "category",
+    "category": "$ITPYK_CAT_STA01",
+    "frames": [{"bmp": "CATPLA.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_PLA02",
+    "type": "category",
+    "category": "$ITPYK_CAT_STA01",
+    "frames": [{"bmp": "CATPLS.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_STC01",
+    "type": "category",
+    "category": "$ITPYK_CAT_STA01",
+    "frames": [{"bmp": "CATSTC.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_PLC01",
+    "type": "category",
+    "category": "$ITPYK_CAT_STA01",
+    "frames": [{"bmp": "CATPLC.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_PLL01",
+    "type": "category",
+    "category": "$ITPYK_CAT_STA01",
+    "frames": [{"bmp": "CATPLL.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_TRW01",
+    "type": "category",
+    "category": "$ITPYK_CAT_TRA01",
+    "frames": [{"bmp": "CATRR.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_ATR01",
+    "type": "category",
+    "category": "$ITPYK_CAT_TRW01",
+    "frames": [{"bmp": "CATARR.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_ATR02",
+    "type": "category",
+    "category": "$ITPYK_CAT_ATR01",
+    "frames": [{"bmp": "CATPRR.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_TRO01",
+    "type": "category",
+    "category": "$ITPYK_CAT_TRW01",
+    "frames": [{"bmp": "CATDRR.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_TRY01",
+    "type": "category",
+    "category": "$ITPYK_CAT_TRA01",
+    "frames": [{"bmp": "CATRRY.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_TRD01",
+    "type": "category",
+    "category": "$ITPYK_CAT_TRA01",
+    "frames":[{"x":141,"y":926,"w":26,"h":26}]
+  },
+  
+  {
+    "id": "$ITPYK_CAT_BSD01",
+    "type": "category",
+    "category": "$ITPYK_CAT_BSS01",
+    "frames": [{"bmp": "CATBSG.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_BST01",
+    "type": "category",
+    "category": "$ITPYK_CAT_BSS01",
+    "frames": [{"bmp": "CATBSS.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_BSM01",
+    "type": "category",
+    "category": "$ITPYK_CAT_BSS01",
+    "frames":[{"x":141,"y":926,"w":26,"h":26}]
+  },
+  
+  {
+    "id": "$ITPYK_CAT_ARD01",
+    "type": "category",
+    "category": "$ITPYK_CAT_RDW01",
+    "frames": [{"bmp": "CATARD.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_ARD02",
+    "type": "category",
+    "category": "$ITPYK_CAT_ARD01",
+    "frames": [{"bmp": "CATLRD.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_LRD01",
+    "type": "category",
+    "category": "$ITPYK_CAT_RDW01",
+    "frames": [{"bmp": "CATLRD.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_DRD01",
+    "type": "category",
+    "category": "$ITPYK_CAT_RDW01",
+    "frames": [{"bmp": "CATDRD.png"}]
+  },
+  
+  
+  {
+    "id": "$ITPYK_CAT_PLATS01",
+    "type": "category",
+    "category": "$ITPYK_CAT_PLA01",
+    "frames": [{"bmp": "CATPLZ.png"}]
+  },
+  {
+    "id": "$ITPYK_CAT_PLATC01",
+    "type": "category",
+    "category": "$ITPYK_CAT_PLA01",
+    "frames": [{"bmp": "CATPLA.png"}]
+  }
+]},
+  {
+    "id": "$ITPYK_CAT_ARD02",
+    "type": "category",
+    "category": "$ITPYK_CAT_ARD01",
+    "frames": [{"bmp": "CATLRD.png"}],
+    "title":"Presets"
+  },
+  {
+    "id": "$ITPYK_CAT_DRD01",
+    "type": "category",
+    "category": "$ITPYK_CAT_RDW01",
+    "frames": [{"bmp": "CATDRD.png"}],
+    "title":"Roadway Decorations"
+  },
+  
+  
+  {
+    "id": "$ITPYK_CAT_PLATS01",
+    "type": "category",
+    "category": "$ITPYK_CAT_PLA01",
+    "frames": [{"bmp": "CATPLZ.png"}],
+    "title id":"draft_cat_platform_side_title"
+  },
+  {
+    "id": "$ITPYK_CAT_PLATC01",
+    "type": "category",
+    "category": "$ITPYK_CAT_PLA01",
+    "frames": [{"bmp": "CATPLA.png"}],
+    "title id":"draft_cat_platform_center_title"
+  }
+]
+  }
+]"draft_cat_platform_center_title"
+  }
+]e id":"draft_cat_platform_center_title"
+  }
+]nter_title"
+  }
+]
+  }
+]AT_RAIL01",
+    "type": "category",
+    "category": "$ITPYK_CAT_TRA01",
+    "frames": [{"bmp": "ITPCATRAIL.png"}],
+    "title id":"draft_cat_rails_title"
+  },
+  {
+    "id": "$ITPYK_CAT_RWDC02",
+    "type": "category",
+    "category": "$ITPYK_CAT_RAIL01",
+    "frames": [{"bmp": "ITPCATDECORD.png"}],
+    "title id":"draft_cat_rails_deco_title"
+  },
+  {
+    "id": "$ITPYK_CAT_RWDC03",
+    "type": "category",
+    "category": "$ITPYK_CAT_TRA01",
+    "frames": [{"bmp": "ITPCATTRYARD.png"}],
+    "title id":"draft_cat_trainyard_title"
+  },
+  {
+    "id": "$ITPYK_CAT_ROAD01",
+    "type": "category",
+    "category": "$ITPYK_CAT_RDW01",
+    "frames": [{"bmp": "ITPCATROAD.png"}],
+    "title id":"draft_cat_roads_title"
+  },
+  {
+    "id": "$ITPYK_CAT_ROADDECO01",
+    "type": "category",
+    "category": "$ITPYK_CAT_RDW01",
+    "frames": [{"bmp": "ITPCATROAD.png"}],
+    "title id":"draft_cat_roads_deco_title"
+  },
+  {
+    "id": "$ITPYK_CAT_BUS01",
+    "type": "category",
+    "category": "$ITPYK_CAT_BSS01",
+    "frames": [{"bmp": "ITPCATBUS.png"}],
+    "title id":"draft_cat_bus_title"
+  },
+  {
+    "id": "$ITPYK_CAT_PLATS01",
+    "type": "category",
+    "category": "$ITPYK_CAT_PLA01",
+    "frames": [{"bmp": "ITPCATPLATHALF.png"}],
+    "title id":"draft_cat_platform_side_title"
+  },
+  {
+    "id": "$ITPYK_CAT_PLATC01",
+    "type": "category",
+    "category": "$ITPYK_CAT_PLA01",
+    "frames": [{"bmp": "ITPCATPLAT.png"}],
+    "title id":"draft_cat_platform_center_title"
+  }
+]ITPYK_CAT_PLATC01",
+    "type": "category",
+    "category": "$ITPYK_CAT_PLA01",
+    "frames": [{"bmp": "ITPCATPLAT.png"}],
+    "title id":"draft_cat_platform_center_title"
+  }
+]":"draft_cat_platform_center_title"
+  }
+]le"
+  }
+]

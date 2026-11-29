@@ -1,0 +1,40 @@
+[
+  {"id":"$ITPYK_RACO_TLAA_A00","type":"animation","frames":[{"bmp":"LAAS.png","x":0,"w":32,"handle y":23}]},
+  {"id":"$ITPYK_RACO_TLAA_A01","type":"animation","frames":[{"bmp":"LAAS.png","x":32,"w":32,"handle y":23}]},
+  {"id":"$ITPYK_RACO_TLAA_A02","type":"animation","frames":[{"bmp":"LAAS.png","x":64,"w":32,"handle y":23}]},
+  {"id":"$ITPYK_RACO_TLAA_A03","type":"animation","frames":[{"bmp":"LAAS.png","x":92,"w":32,"handle y":23}]},
+  
+  {"id":"$ITPYK_RACO_TLAA_B00","type":"animation","frames":[{"bmp":"LAA.png","x":0,"w":32,"handle y":23}]},
+  {"id":"$ITPYK_RACO_TLAA_B01","type":"animation","frames":[{"bmp":"LAA.png","x":32,"w":32,"handle y":23}]},
+  {"id":"$ITPYK_RACO_TLAA_B02","type":"animation","frames":[{"bmp":"LAA.png","x":64,"w":32,"handle y":23}]},
+  {"id":"$ITPYK_RACO_TLAA_B03","type":"animation","frames":[{"bmp":"LAA.png","x":92,"w":32,"handle y":23}]},
+  
+  {"id":"$ITPYK_RACO_TLAA_B04","type":"animation","frames":[{"bmp":"LAAD.png","x":0,"w":32,"handle y":23}]},
+  {"id":"$ITPYK_RACO_TLAA_B05","type":"animation","frames":[{"bmp":"LAAD.png","x":32,"w":32,"handle y":23}]},
+  {"id":"$ITPYK_RACO_TLAA_B06","type":"animation","frames":[{"bmp":"LAAD.png","x":64,"w":32,"handle y":23}]},
+  {"id":"$ITPYK_RACO_TLAA_B07","type":"animation","frames":[{"bmp":"LAAD.png","x":92,"w":32,"handle y":23}]},
+  {"id":"$ITPYK_RACO_TLAA_B08","type":"animation","frames":[{"bmp":"LAAD.png","x":128,"w":32,"handle y":23}]},
+  {"id":"$ITPYK_RACO_TLAA_B09","type":"animation","frames":[{"bmp":"LAAD.png","x":160,"w":32,"handle y":23}]},
+  
+  {
+    "id":"$ITPYK_RACO_TLAA00",
+    "type":"road decoration",
+    "template":"$ITPYK_TEMP_RD00",
+    "min dirs":2,"max dirs":4,"line tool":true,
+    "animation":[{"id":"$ITPYK_RACO_TLAA_A00"},{"id":"$ITPYK_RACO_TLAA_A02"}],
+    "frame animation indices":[[0,1],[0,1],[1],[1],[0],[0],[],[],[0,1],[0,1],[1],[1],[0],[0],[],[]],
+    "animation fg":[{"id":"$ITPYK_RACO_TLAA_A01"},{"id":"$ITPYK_RACO_TLAA_A03"}],
+    "frame animation fg indices":[[0,1],[0],[0,1],[0],[0,1],[0],[0,1],[0],[1],[],[1],[],[1],[],[1],[]]
+  },
+  {
+    "id":"$ITPYK_RACO_TLAA01",
+    "type":"road decoration",
+    "template":"$ITPYK_TEMP_RD00",
+    "min dirs":2,"max dirs":4,
+    "line tool":true,
+    "animation":[{"id":"$ITPYK_RACO_TLAA_B00"},{"id":"$ITPYK_RACO_TLAA_B02"},{"id":"$ITPYK_RACO_TLAA_B04"},{"id":"$ITPYK_RACO_TLAA_B06"},{"id":"$ITPYK_RACO_TLAA_B08"}],
+    "frame animation indices":[[0,1],[0,1],[1],[3],[0],[0],[4],[4],[0,1],[4],[1],[4],[2],[4],[4],[4]],
+    "animation fg":[{"id":"$ITPYK_RACO_TLAA_B01"},{"id":"$ITPYK_RACO_TLAA_B03"},{"id":"$ITPYK_RACO_TLAA_B05"},{"id":"$ITPYK_RACO_TLAA_B07"},{"id":"$ITPYK_RACO_TLAA_B09"}],
+    "frame animation fg indices":[[0,1],[0],[0,1],[3],[0,1],[0],[4],[4],[1],[4],[1],[4],[2],[4],[4],[4]]
+  }
+]]

@@ -1,0 +1,369 @@
+[
+  {
+    "id": "$ITPYK_ROAD_PROV_DIA",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "speed": 2.25,
+    "price": 128,
+    "monthly price": 5,
+    "level": 2,
+    "allow diagonal": true,
+    "hidden": true,
+    "requirements": [
+      {"type": "RANK","id": "$rnk_village_medium"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/White_Single_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_dia_white.png","count": 16,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_PROV",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "speed": 2.25,
+    "price": 128,
+    "monthly price": 5,
+    "level": 2,
+    "category": "$cat_hidden00",
+    "diagonal road": "$ITPYK_ROAD_PROV_DIA",
+    "requirements": [
+      {"type": "RANK","id": "$rnk_village_medium"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/White_Single_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_white.png","count": 16,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_NAT_DIA",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "speed": 2.25,
+    "price": 128,
+    "monthly price": 5,
+    "level": 2,
+    "allow diagonal": true,
+    "hidden": true,
+    "requirements": [
+      {"type": "RANK","id": "$rnk_village_medium"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/Yellow_Single_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_dia_yellow.png","count": 16,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_NAT",
+    "old id": "$K012ITP_ROAD_NAT",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "speed": 2.25,
+    "price": 128,
+    "monthly price": 5,
+    "level": 2,
+    "category": "$cat_hidden00",
+    "diagonal road": "$ITPYK_ROAD_NAT_DIA",
+    "requirements": [
+      {"type": "RANK","id": "$rnk_village_medium"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/Yellow_Single_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_yellow.png","count": 16,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_PROV_ONE_DIA",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "speed": 2.25,
+    "price": 128,
+    "monthly price": 5,
+    "level": 2,
+    "one way": true,
+    "allow diagonal": true,
+    "hidden": true,
+    "requirements": [
+      {"type": "RANK","id": "$rnk_town_small"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/White_Single_one_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_dia_white.png","count": 16,"w": 32,"copies": 4}
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_PROV_ONE",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "diagonal road": "$ITPYK_ROAD_PROV_ONE_DIA",
+    "speed": 2.25,
+    "price": 128,
+    "monthly price": 5,
+    "level": 2,
+    "one way": true,
+    "category": "$cat_hidden00",
+    "requirements": [
+      {"type": "RANK","id": "$rnk_town_small"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/White_Single_one_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_white.png","count": 16,"w": 32,"copies": 4}
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_NAT_ONE_DIA",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "speed": 2.25,
+    "price": 128,
+    "monthly price": 5,
+    "level": 2,
+    "one way": true,
+    "allow diagonal": true,
+    "hidden": true,
+    "requirements": [
+      {"type": "RANK","id": "$rnk_town_small"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/Yellow_Single_one_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_yellow.png","count": 16,"w": 32,"copies": 3}
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_NAT_ONE",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "diagonal road": "$ITPYK_ROAD_NAT_ONE_DIA",
+    "speed": 2.25,
+    "price": 128,
+    "monthly price": 5,
+    "level": 2,
+    "one way": true,
+    "category": "$cat_hidden00",
+    "requirements": [
+      {"type": "RANK","id": "$rnk_town_small"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/Yellow_Single_one_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_yellow.png","count": 16,"w": 32,"copies": 3}
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_BUSW_DIA",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "speed": 2.5,
+    "price": 256,
+    "monthly price": 5,
+    "level": 2,
+    "flag normal": false,
+    "flag pkw": false,
+    "flag lkw": false,
+    "flag bus": true,
+    "allow diagonal": true,
+    "hidden": true,
+    "requirements": [
+      {"type": "BUILDING","id":"$busdepot00"},
+      {"type": "RANK","id": "$rnk_town_small"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/Bus_White_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_dia_bus_white.png","count": 16,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_BUSW",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "diagonal road": "$ITPYK_ROAD_BUSW_DIA",
+    "speed": 2.5,
+    "price": 256,
+    "monthly price": 5,
+    "level": 2,
+    "flag normal": false,
+    "flag pkw": false,
+    "flag lkw": false,
+    "flag bus": true,
+    "category": "$cat_hidden00",
+    "requirements": [
+      {"type": "BUILDING","id":"$busdepot00"},
+      {"type": "RANK","id": "$rnk_town_small"}
+    ],
+    "preview frames": [
+      {
+        "bmp": "Ikon/Bus_White_City.png"
+      }
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_bus_white.png","count": 16,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_BUSY_DIA",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "speed": 2.5,
+    "price": 256,
+    "monthly price": 5,
+    "level": 2,
+    "flag normal": false,
+    "flag pkw": false,
+    "flag lkw": false,
+    "flag bus": true,
+    "allow diagonal": true,
+    "hidden": true,
+    "requirements": [
+      {"type": "BUILDING","id":"$busdepot00"},
+      {"type": "RANK","id": "$rnk_town_small"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/Bus_Yellow_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_dia_bus_yellow.png","count": 16,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_BUSY",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "diagonal road": "$ITPYK_ROAD_BUSY_DIA",
+    "speed": 2.5,
+    "price": 256,
+    "monthly price": 5,
+    "level": 2,
+    "flag normal": false,
+    "flag pkw": false,
+    "flag lkw": false,
+    "flag bus": true,
+    "category": "$cat_hidden00",
+    "requirements": [
+      {"type": "BUILDING","id":"$busdepot00"},
+      {"type": "RANK","id": "$rnk_town_small"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/Bus_Yellow_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_bus_yellow.png","count": 16,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_Blank_dia",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "speed": 2.25,
+    "price": 128,
+    "monthly price": 5,
+    "level": 1,
+    "allow diagonal": true,
+    "hidden": true,
+    "requirements": [
+      {"type": "RANK","id": "$rnk_hamlet"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/Blank_Single_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_dia_blank.png","count": 16,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_Blank",
+    "old id": "$K012ITP_ROAD_Blank",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "speed": 2.25,
+    "price": 128,
+    "monthly price": 5,
+    "level": 1,
+    "category": "$cat_hidden00",
+    "diagonal road": "$ITPYK_ROAD_Blank_dia",
+    "requirements": [
+      {"type": "RANK","id": "$rnk_hamlet"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/Blank_Single_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_blank.png","count": 16,"w": 32}
+    ]
+  }
+]
+hor": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "speed": 2.25,
+    "price": 128,
+    "monthly price": 5,
+    "level": 1,
+    "allow diagonal": true,
+    "hidden": true,
+    "title id": "draft_road_rdbk_title",
+    "text id": "draft_road_rdbk_text",
+    "requirements": [
+      {"type": "RANK","id": "$rnk_hamlet"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/Blank_Single_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_dia_blank.png","count": 16,"w": 32}
+    ]
+  },
+  {
+    "id": "$ITPYK_ROAD_Blank",
+    "old id": "$K012ITP_ROAD_Blank",
+    "type": "road",
+    "author": "Kiki012",
+    "template": "$ITPYK_TEMP_ROAD00",
+    "speed": 2.25,
+    "price": 128,
+    "monthly price": 5,
+    "level": 1,
+    "category": "$cat_hidden00",
+    "diagonal road": "$ITPYK_ROAD_Blank_dia",
+    "title id": "draft_road_rdbk_title",
+    "text id": "draft_road_rdbk_text",
+    "requirements": [
+      {"type": "RANK","id": "$rnk_hamlet"}
+    ],
+    "preview frames": [
+      {"bmp": "Ikon/Blank_Single_City.png"}
+    ],
+    "frames": [
+      {"bmp": "road_asphalt_blank.png","count": 16,"w": 32}
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "$ITPYK_TEMP_RD00",
+    "type": "template",
+    "category": "$ITPYK_CAT_TRO01",
+    "template": ["$ITPYK_TEMP_GAUGE"],
+    "preview road": "$ITPYK_RAIL",
+    "price": 500,
+    "rotation aware": true
+  },
+  {
+    "id": "$ITPYK_TEMP_RDS00",
+    "type": "template",
+    "template": ["$ITPYK_TEMP_RD00"],
+    "min dirs": 2,"max dirs": 2,
+    "exclusive": true,
+    "frame animation indices": [[0, 1], [0, 1], [1], [], [0], [0], [], [], [0, 1], [], [1], [1], [], [0], [], []],
+    "frame animation fg indices": [[0, 1], [0], [0, 1], [], [0, 1], [0], [], [0], [1], [], [1], [], [], [], [1], []]
+  },
+  {
+    "id": "$ITPYK_TEMP_RDS01",
+    "type": "template",
+    "template": ["$ITPYK_TEMP_RD00"],
+    "min dirs": 2,"max dirs": 2,
+    "speed": 0.1,"enter speed": 0.2,"exit speed": 0.18,
+    "exclusive": true,
+    "frame animation indices": [[0, 1], [0, 1], [1], [], [0], [0], [], [], [0, 1], [], [1], [1], [], [0], [], []],
+    "frame animation fg indices": [[0, 1], [0], [0, 1], [], [0, 1], [0], [], [0], [1], [], [1], [], [], [], [1], []]
+  },
+  {
+    "id": "$ITPYK_TEMP_RDD00",
+    "type": "template",
+    "template": ["$ITPYK_TEMP_RD00"],
+    "min dirs":2,"max dirs":2,
+    "speed":0.5,
+    "line tool":true,
+    "frame animation indices":[[0,1],[0,1],[1],[],[0],[0],[],[],[0,1],[],[1],[1],[],[0],[],[]],
+    "frame animation fg indices":[[0,1],[0],[0,1],[],[0,1],[0],[],[0],[1],[],[1],[],[],[],[1],[]]
+  },
+  
+  {"id":"$ITPYK_RACO_DECT00","type":"animation","frames":[{"x":0,"y":0,"w":0,"h":0,"handle y":23}]},
+  {
+    "id": "$ITPYK_RACO_DETC",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_RDS00",
+    "min dirs": 0,"max dirs": 4,
+    "hidden":true,
+    "animation": [{ "id": "$ITPYK_RACO_DECT00" }, { "id": "$ITPYK_RACO_DECT00" }]
+  }
+]

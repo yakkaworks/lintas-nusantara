@@ -1,0 +1,31 @@
+[
+  { "id": "$ITPYK_ANAR_DS01", "type": "animation", "frames": [{ "bmp": "slope2t.png", "x": 0, "y":0, "w": 32, "h":33, "handle y": 18, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DS02", "type": "animation", "frames": [{ "bmp": "slope2t.png", "x": 32, "y":0, "w": 32, "h":33, "handle y": 18, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DS03", "type": "animation", "frames": [{ "bmp": "slope2t.png", "x": 64, "y":0, "w": 32, "h":33, "handle y": 18, "handle x": 0 }] },
+  { "id": "$ITPYK_ANAR_DS04", "type": "animation", "frames": [{ "bmp": "slope2t.png", "x": 96, "y":0, "w": 32, "h":33, "handle y": 18, "handle x": 0 }] },
+  
+  {
+    "id": "$ITPYK_ARDC_ARS1",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_ARD00",
+    "animation": [{ "id": "$ITPYK_ANAR_DS01" }]
+  },
+  {
+    "id": "$ITPYK_ARDC_ARS2",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_ARD00",
+    "animation": [{ "id": "$ITPYK_ANAR_DS02" }]
+  },
+  {
+    "id": "$ITPYK_ARDC_ARS3",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_ARD00",
+    "animation": [{ "id": "$ITPYK_ANAR_DS03" }]
+  },
+  {
+    "id": "$ITPYK_ARDC_ARS4",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_ARD00",
+    "animation": [{ "id": "$ITPYK_ANAR_DS04" }]
+  }
+]

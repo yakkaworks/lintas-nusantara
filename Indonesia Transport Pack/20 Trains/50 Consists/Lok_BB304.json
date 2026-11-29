@@ -1,0 +1,50 @@
+[
+  {
+    "id": "$ITPYK_TRBB304_PAR",
+    "type": "train car",
+    "template": ["$ITPYK_TEMP_TRN01","$ITPYK_TEMP_MTLP"],
+    "speed": 2.4,
+    "frames": [{"x":0,"y":0,"w":0,"h":0,"count":4}],
+    "tail": ["$ITPYK_TR_BB304","$car_null00", "$ITPYK_TR_K3L60","$car_null00", "$ITPYK_TR_K3L60", "$car_null00", "$ITPYK_TR_K3L60", "$car_null00", "$ITPYK_TR_K3L60", "$car_null00", "$ITPYK_TR_K3L60", "$car_null00", "$ITPYK_TR_BL60"]
+  },
+  {
+    "id": "$ITPYK_TRBB304_BIMA",
+    "type": "train car",
+    "template": ["$ITPYK_TEMP_TRN01","$ITPYK_TEMP_MTLP"],
+    "speed": 2.4,
+    "frames": [{"x":0,"y":0,"w":0,"h":0,"count":4}],
+    "tail": ["$ITPYK_TR_BB304",
+    "$car_null00", "$ITPYK_TR_K3L80","$car_null00", "$ITPYK_TR_K3L80", "$car_null00", "$ITPYK_TR_K3L80", "$car_null00", "$ITPYK_TR_K3L80", "$car_null00", "$ITPYK_TR_K3L80", "$car_null00", "$ITPYK_TR_BL80"]
+  },
+  {
+    "id": "$ITPYK_TRBB304_PND",
+    "type": "train car",
+    "template": ["$ITPYK_TEMP_TRN01","$ITPYK_TEMP_MTLP"],
+    "speed": 3,
+    "frames": [
+      {"x":0,"y":0,"w":0,"h":0,"count":4}
+    ],
+    "tail": ["$ITPYK_TR_BB304M", "$car_null00", "$ITPYK_TR_K3L10", "$car_null00", "$ITPYK_TR_K3L10", "$car_null00", "$ITPYK_TR_K3L10"]
+  },
+  
+  {
+    "id": "$ITPYK_TRBB304_KRK",
+    "type": "train car",
+    "template": ["$ITPYK_TEMP_TRN01","$ITPYK_TEMP_MTFR"],
+    "speed": 3,
+    "frames": [
+      {"x":0,"y":0,"w":0,"h":0,"count":4}
+    ],
+    "tail": ["$ITPYK_TR_BB304M", "$car_null00", "$ITPYK_TR_BKRK", "$car_null00", "$ITPYK_TR_BKRK", "$car_null00", "$ITPYK_TR_BKRK", "$car_null00", "$ITPYK_TR_BKRK", "$car_null00", "$ITPYK_TR_BKRK"]
+  },
+  {
+    "id": "$ITPYK_TRBB304_KTL",
+    "type": "train car",
+    "template": ["$ITPYK_TEMP_TRN01","$ITPYK_TEMP_MTFR"],
+    "speed": 3,
+    "frames": [
+      {"x":0,"y":0,"w":0,"h":0,"count":4}
+    ],
+    "tail": ["$ITPYK_TR_BB301", "$car_null00", "$ITPYK_TR_KMIN", "$car_null00", "$ITPYK_TR_KMIN", "$car_null00", "$ITPYK_TR_KMIN", "$car_null00", "$ITPYK_TR_KMIN", "$car_null00", "$ITPYK_TR_KMIN", "$car_null00", "$ITPYK_TR_KMIN", "$car_null00", "$ITPYK_TR_KMIN", "$car_null00", "$ITPYK_TR_KMIN"]
+  }
+]

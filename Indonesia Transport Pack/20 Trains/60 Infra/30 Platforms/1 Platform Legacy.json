@@ -1,0 +1,51 @@
+[
+  {
+    "id": "$ITPYK_TEMP_FPL00",
+    "type": "template",
+    "category": "$ITPYK_CAT_PLL01",
+    "meta": {"tags": {"passenger_train_platform": {}}},
+    "price": 500,
+    "build time": 5,
+    "power": 0,"water": 0,
+    "monthly price": 50,
+    "capacity": 30,
+    "width": 1,"height": 1,
+    "draw ground": true,
+    "needs road": false,
+    "rotation aware": true
+  },
+  {
+    "id": "$ITPYK_PLS00",
+    "type": "decoration",
+    "frames": [
+      { "bmp": "Peron A.png", "w": 32, "h":27, "count": "4" },
+      { "bmp": "Peron B.png", "w": 32, "h":27, "count": "4" },
+      { "bmp": "Peron C.png", "w": 32, "h":19, "count": "4" },
+      { "bmp": "Peron D.png", "w": 32, "h":25, "count": "4" }
+    ],
+    "template":"$ITPYK_TEMP_FPL00"
+  },
+  {
+    "id": "$ITPYK_PLC00",
+    "type": "decoration",
+    "frames": [{ "bmp": "ATPE.png", "w": 32, "h":27, "count":4 }],
+    "template":"$ITPYK_TEMP_FPL00"
+  },
+  
+  { "id": "$ITPYK_ANI_Roof2", "type": "animation", "frames": [{ "bmp": "ATST.png", "x": 0, "w": 37, "handle y": 24,"handle x": 2 }] },
+  { "id": "$ITPYK_ANI_Roof4", "type": "animation", "frames": [{ "bmp": "ATST.png", "x": 37, "w": 35, "handle y": 23 }] },
+  {
+    "id": "$ITPYK_RADE_ROOF00",
+    "type": "road decoration",
+    "category": "$ITPYK_CAT_PLL01",
+    "preview road": "$ITPYK_RAIL",
+    "price": 500,
+    "rotation aware": true,
+    "line tool": true,
+    "template": ["$ITPYK_TEMP_GAUGE"],
+    "animation fg": [{ "id": "$ITPYK_ANI_Roof2" }, { "id": "$ITPYK_ANI_Roof4" }],
+    "frame animation fg indices": [[0, 1], [0], [0, 1], [], [0, 1], [0], [], [0], [1], [], [1], [], [], [], [1], []]
+  }
+]0, 1], [0], [0, 1], [], [0, 1], [0], [], [0], [1], [], [1], [], [], [], [1], []]
+  }
+]

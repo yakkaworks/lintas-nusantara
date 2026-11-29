@@ -1,0 +1,23 @@
+[
+  {"id":"$ITPYK_RACO_SLOPA00","type":"animation","frames":[{"bmp":"slope.png","x":0,"w":48,"handle y":23}]},
+  {"id":"$ITPYK_RACO_SLOPA01","type":"animation","frames":[{"bmp":"slope.png","x":48,"w":48,"handle y":23}]},
+  {"id":"$ITPYK_RACO_SLOPA02","type":"animation","frames":[{"bmp":"slope.png","x":96,"w":48,"handle y":23}]},
+  {"id":"$ITPYK_RACO_SLOPA03","type":"animation","frames":[{"bmp":"slope.png","x":144,"w":48,"handle y":23}]},
+  
+  {
+    "id":"$ITPYK_RACO_SLOP00",
+    "type":"road decoration",
+    "template":"$ITPYK_TEMP_RD00",
+    "min dirs":2,"max dirs":4,
+    "animation":[{"id":"$ITPYK_RACO_SLOPA00"},{"id":"$ITPYK_RACO_SLOPA01"}],
+    "frame animation indices":[[0,1],[0,1],[1],[1],[0],[0],[],[],[0,1],[0,1],[1],[1],[0],[0],[],[]]
+  },
+  {
+    "id":"$ITPYK_RACO_SLOP01",
+    "type":"road decoration",
+    "template":"$ITPYK_TEMP_RD00",
+    "min dirs":2,"max dirs":4,
+    "animation":[{"id":"$ITPYK_RACO_SLOPA02"},{"id":"$ITPYK_RACO_SLOPA03"}],
+    "frame animation indices":[[0,1],[0,1],[1],[1],[0],[0],[],[],[0,1],[0,1],[1],[1],[0],[0],[],[]]
+  }
+]

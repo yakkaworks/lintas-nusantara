@@ -1,0 +1,391 @@
+[
+  {
+    "id": "$ITPYK_TRYARDRDC_BB200_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB200_a"},{"id": "$ITPYK_ANITYRD_BB200_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB200_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB200_c"},{"id": "$ITPYK_ANITYRD_BB200_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_BB201_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB201_a"},{"id": "$ITPYK_ANITYRD_BB201_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB201_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB201_c"},{"id": "$ITPYK_ANITYRD_BB201_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_BB202_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB202_a"},{"id": "$ITPYK_ANITYRD_BB202_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB202_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB202_c"},{"id": "$ITPYK_ANITYRD_BB202_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_BB203_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB203_a"},{"id": "$ITPYK_ANITYRD_BB203_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB203_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB203_c"},{"id": "$ITPYK_ANITYRD_BB203_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_BB204_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB204_a"},{"id": "$ITPYK_ANITYRD_BB204_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB204_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB204_c"},{"id": "$ITPYK_ANITYRD_BB204_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_BB300_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB300_a"},{"id": "$ITPYK_ANITYRD_BB300_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB300_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB300_c"},{"id": "$ITPYK_ANITYRD_BB300_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_BB301_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB301_a"},{"id": "$ITPYK_ANITYRD_BB301_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB301_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB301_c"},{"id": "$ITPYK_ANITYRD_BB301_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_BB302_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB302_a"},{"id": "$ITPYK_ANITYRD_BB302_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB302_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB302_c"},{"id": "$ITPYK_ANITYRD_BB302_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_BB302V_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB302V_a"},{"id": "$ITPYK_ANITYRD_BB302V_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB302V_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB302V_c"},{"id": "$ITPYK_ANITYRD_BB302V_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_BB303_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB303_a"},{"id": "$ITPYK_ANITYRD_BB303_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB303_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB303_c"},{"id": "$ITPYK_ANITYRD_BB303_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_BB304_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB304_a"},{"id": "$ITPYK_ANITYRD_BB304_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB304_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB304_c"},{"id": "$ITPYK_ANITYRD_BB304_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_BB304M_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB304M_a"},{"id": "$ITPYK_ANITYRD_BB304M_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB304M_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB304M_c"},{"id": "$ITPYK_ANITYRD_BB304M_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_BB305JR_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB305JR_a"},{"id": "$ITPYK_ANITYRD_BB305JR_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB305JR_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB305JR_c"},{"id": "$ITPYK_ANITYRD_BB305JR_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_BB305CFD_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB305CFD_a"},{"id": "$ITPYK_ANITYRD_BB305CFD_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB305CFD_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB305CFD_c"},{"id": "$ITPYK_ANITYRD_BB305CFD_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_BB306_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB306_a"},{"id": "$ITPYK_ANITYRD_BB306_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_BB306_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_BB306_c"},{"id": "$ITPYK_ANITYRD_BB306_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_CC200_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC200_a"},{"id": "$ITPYK_ANITYRD_CC200_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_CC200_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC200_c"},{"id": "$ITPYK_ANITYRD_CC200_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_CC201_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC201_a"},{"id": "$ITPYK_ANITYRD_CC201_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_CC201_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC201_c"},{"id": "$ITPYK_ANITYRD_CC201_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_CC201V_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC201V_a"},{"id": "$ITPYK_ANITYRD_CC201V_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_CC201V_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC201V_c"},{"id": "$ITPYK_ANITYRD_CC201V_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_CC201R_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC201R_a"},{"id": "$ITPYK_ANITYRD_CC201R_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_CC201R_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC201R_c"},{"id": "$ITPYK_ANITYRD_CC201R_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_CC202_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC202_a"},{"id": "$ITPYK_ANITYRD_CC202_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_CC202_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC202_c"},{"id": "$ITPYK_ANITYRD_CC202_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_CC203_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC203_a"},{"id": "$ITPYK_ANITYRD_CC203_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_CC203_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC203_c"},{"id": "$ITPYK_ANITYRD_CC203_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_CC203B_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC203B_a"},{"id": "$ITPYK_ANITYRD_CC203B_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_CC203B_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC203B_c"},{"id": "$ITPYK_ANITYRD_CC203B_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_CC203_KERTAS_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC203_KERTAS_a"},{"id": "$ITPYK_ANITYRD_CC203_KERTAS_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_CC203_KERTAS_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC203_KERTAS_c"},{"id": "$ITPYK_ANITYRD_CC203_KERTAS_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_CC204_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC204_a"},{"id": "$ITPYK_ANITYRD_CC204_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_CC204_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC204_c"},{"id": "$ITPYK_ANITYRD_CC204_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_CC205_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC205_a"},{"id": "$ITPYK_ANITYRD_CC205_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_CC205_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC205_c"},{"id": "$ITPYK_ANITYRD_CC205_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_CC206_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC206_a"},{"id": "$ITPYK_ANITYRD_CC206_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_CC206_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC206_c"},{"id": "$ITPYK_ANITYRD_CC206_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_CC207_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC207_a"},{"id": "$ITPYK_ANITYRD_CC207_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_CC207_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC207_c"},{"id": "$ITPYK_ANITYRD_CC207_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_CC300_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC300_a"},{"id": "$ITPYK_ANITYRD_CC300_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_CC300_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_CC300_c"},{"id": "$ITPYK_ANITYRD_CC300_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_ESS3200_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_ESS3200_a"},{"id": "$ITPYK_ANITYRD_ESS3200_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_ESS3200_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_ESS3200_c"},{"id": "$ITPYK_ANITYRD_ESS3200_d"}]
+  },
+  
+  {
+    "id": "$ITPYK_TRYARDRDC_ESS3000_A",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_ESS3000_a"},{"id": "$ITPYK_ANITYRD_ESS3000_b"}]
+  },
+  {
+    "id": "$ITPYK_TRYARDRDC_ESS3000_B",
+    "type": "road decoration",
+    "template": "$ITPYK_TEMP_TYRD00",
+    "animation": [{"id": "$ITPYK_ANITYRD_ESS3000_c"},{"id": "$ITPYK_ANITYRD_ESS3000_d"}]
+  }
+]

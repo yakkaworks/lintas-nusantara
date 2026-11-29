@@ -1,0 +1,949 @@
+[
+  { "id": "$ITPYK_PLSANIM_R1", "type": "animation", "frames": [{ "bmp": "PS1_R1.png", "count": 4, "w": 32 }], "rotation aware": true },
+  { "id": "$ITPYK_PLSANIM_R2", "type": "animation", "frames": [{ "bmp": "PS1_R2.png", "count": 4, "w": 32 }], "rotation aware": true },
+  { "id": "$ITPYK_PLSANIM_F1", "type": "animation", "frames": [{ "bmp": "PS1_F1.png", "count": 4, "w": 32 }], "rotation aware": true },
+  { "id": "$ITPYK_PLSANIM_P1", "type": "animation", "frames": [{ "bmp": "PS1_PL.png", "count": 4, "w": 32 }], "rotation aware": true },
+  { "id": "$ITPYK_PLSANIM_P2", "type": "animation", "frames": [{ "bmp": "PS1_PM.png", "count": 4, "w": 32 }], "rotation aware": true },
+  { "id": "$ITPYK_PLSANIM_P3", "type": "animation", "frames": [{ "bmp": "PS1_PD.png", "count": 4, "w": 32 }], "rotation aware": true },
+
+  {
+    "id": "$ITPYK_TEMP_FPLS01",
+    "type": "template",
+    "template": "$ITPYK_TEMP_FPL00",
+    "category": "$ITPYK_CAT_PLATS01",
+    "title id": "draft_ITPYK_STR_FPLS01_title",
+    "text id": "draft_ITPYK_STR_FPLS01_text",
+    "meta": { "tags": { "passenger_train_platform": {} } }
+  },
+
+  //Decor less
+  {
+    "id": "$ITPYK_PLS01",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }]
+  },
+  {
+    "id": "$ITPYK_PLS01P1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS01P2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS01P3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 }]
+  },
+  //Fence
+  {
+    "id": "$ITPYK_PLS01F",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS01FP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS01FP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS01FP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 }
+    ]
+  },
+  //Roof
+  {
+    "id": "$ITPYK_PLS01R",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS01RP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS01RP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS01RP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  //Fence & Roof
+  {
+    "id": "$ITPYK_PLS01RF",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS01RFP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS01RFP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS01RFP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  //Roof
+  {
+    "id": "$ITPYK_PLS01R2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS01R2P1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS01R2P2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS01R2P3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  //Fence & Roof
+  {
+    "id": "$ITPYK_PLS01R2F",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS01R2FP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS01R2FP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS01R2FP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B1.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+
+  // Second Variant
+
+  //Decor less
+  {
+    "id": "$ITPYK_PLS02",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }]
+  },
+  {
+    "id": "$ITPYK_PLS02P1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS02P2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS02P3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 }]
+  },
+  //Fence
+  {
+    "id": "$ITPYK_PLS02F",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS02FP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS02FP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS02FP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 }
+    ]
+  },
+  //Roof
+  {
+    "id": "$ITPYK_PLS02R",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS02RP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS02RP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS02RP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  //Fence & Roof
+  {
+    "id": "$ITPYK_PLS02RF",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS02RFP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS02RFP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS02RFP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  //Roof
+  {
+    "id": "$ITPYK_PLS02R2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS02R2P1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS02R2P2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS02R2P3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  //Fence & Roof
+  {
+    "id": "$ITPYK_PLS02R2F",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS02R2FP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS02R2FP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS02R2FP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B2.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+
+  //Third Variant
+
+  //Decor less
+  {
+    "id": "$ITPYK_PLS03",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }]
+  },
+  {
+    "id": "$ITPYK_PLS03P1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS03P2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS03P3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 }]
+  },
+  //Fence
+  {
+    "id": "$ITPYK_PLS03F",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS03FP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS03FP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS03FP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 }
+    ]
+  },
+  //Roof
+  {
+    "id": "$ITPYK_PLS03R",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS03RP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS03RP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS03RP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  //Fence & Roof
+  {
+    "id": "$ITPYK_PLS03RF",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS03RFP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS03RFP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS03RFP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  //Roof
+  {
+    "id": "$ITPYK_PLS03R2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS03R2P1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS03R2P2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS03R2P3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  //Fence & Roof
+  {
+    "id": "$ITPYK_PLS03R2F",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS03R2FP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS03R2FP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS03R2FP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B3.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+
+  //Fourth Variant
+
+  //Decor less
+  {
+    "id": "$ITPYK_PLS04",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }]
+  },
+  {
+    "id": "$ITPYK_PLS04P1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS04P2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS04P3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 }]
+  },
+  //Fence
+  {
+    "id": "$ITPYK_PLS04F",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS04FP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS04FP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS04FP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 }
+    ]
+  },
+  //Roof
+  {
+    "id": "$ITPYK_PLS04R",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS04RP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS04RP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS04RP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  //Fence & Roof
+  {
+    "id": "$ITPYK_PLS04RF",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS04RFP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS04RFP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS04RFP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R1", "x": 0, "y": -17 }
+    ]
+  },
+  //Roof
+  {
+    "id": "$ITPYK_PLS04R2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [{ "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }]
+  },
+  {
+    "id": "$ITPYK_PLS04R2P1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS04R2P2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS04R2P3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  //Fence & Roof
+  {
+    "id": "$ITPYK_PLS04R2F",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS04R2FP1",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS04R2FP2",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P2", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  },
+  {
+    "id": "$ITPYK_PLS04R2FP3",
+    "type": "railway station",
+    "template": "$ITPYK_TEMP_FPLS01",
+    "frames": [{ "bmp": "PS1_B4.png", "w": 32, "count": 4 }],
+    "animation": [
+      { "id": "$ITPYK_PLSANIM_F1", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_P3", "x": 0, "y": -17 },
+      { "id": "$ITPYK_PLSANIM_R2", "x": 0, "y": -17 }
+    ]
+  }
+]
+]

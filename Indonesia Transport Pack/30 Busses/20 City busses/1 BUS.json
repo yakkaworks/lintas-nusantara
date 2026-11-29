@@ -1,0 +1,30 @@
+[
+  {
+    "id": "$ITPYK_TEMP_BUS01",
+    "type": "template",
+    "capacity": 40,
+    "flag normal":false,
+    "flag bus":true,
+    "moveable":false,
+    "chargeable": false,
+    "v2": [0, 2, -2, 0,  0, 0, 1, 0],
+    "meta": {"tags": {"ts_normal_bus": {}}},
+    "frames per variant": 8
+  },
+  {
+    "id":"$ITPYK_BUS_TRJ00",
+    "type":"bus",
+    "template":"$ITPYK_TEMP_BUS01",
+    "speed":2,
+    "frames":[
+      {"bmp":"Bus 10m.png","count":4,"w":20},
+      {"bmp":"Bus 10m.png","w":16,"x":80},
+      {"bmp":"Bus 10m.png","w":5,"x":96,"handle x":-3},
+      {"bmp":"Bus 10m.png","w":16,"x":101},
+      {"bmp":"Bus 10m.png","w":5,"x":117,"handle x":-3}
+    ]/*,
+    "animation":[
+      {"id":"$ITPYK_ANI_BB200","x":-15}
+    ]*/
+  }
+]

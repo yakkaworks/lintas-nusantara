@@ -1,0 +1,42 @@
+[
+  {
+    "id": "$ITPYK_TRBB204_SKRF",
+    "type": "train car",
+    "template": ["$ITPYK_TEMP_TRN01","$ITPYK_TEMP_MTLP"],
+    "speed": 1.2,
+    "frames": [
+      {"x":0,"y":0,"w":0,"h":0,"count":4}
+    ],
+    "tail": ["$ITPYK_TR_BB204", "$car_null00", "$ITPYK_TR_K3LSKR", "$car_null00", "$ITPYK_TR_K3LSKR", "$car_null00", "$ITPYK_TR_K3LSKR","$car_null00", "$ITPYK_TR_K3LSKR"]
+  },
+  {
+    "id": "$ITPYK_TRBB204_SKRR",
+    "type": "train car",
+    "template": ["$ITPYK_TEMP_TRN01","$ITPYK_TEMP_MTLP"],
+    "speed": 1.2,
+    "frames": [
+      {"x":0,"y":0,"w":0,"h":0,"count":4}
+    ],
+    "tail": ["$ITPYK_TR_K3LSKR", "$car_null00", "$ITPYK_TR_K3LSKR", "$car_null00", "$ITPYK_TR_K3LSKR", "$car_null00", "$ITPYK_TR_K3LSKR","$car_null00", "$ITPYK_TR_BB204"]
+  },
+  {
+    "id": "$ITPYK_TRBB204_BTBF",
+    "type": "train car",
+    "template": ["$ITPYK_TEMP_TRN01","$ITPYK_TEMP_MTFR"],
+    "speed": 1.2,
+    "frames": [
+      {"x":0,"y":0,"w":0,"h":0,"count":4}
+    ],
+    "tail": ["$ITPYK_TR_BB204", "$car_null00", "$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BBAT"]
+  },
+  {
+    "id": "$ITPYK_TRBB204_BTBR",
+    "type": "train car",
+    "template": ["$ITPYK_TEMP_TRN01","$ITPYK_TEMP_MTFR"],
+    "speed": 1.2,
+    "frames": [
+      {"x":0,"y":0,"w":0,"h":0,"count":4}
+    ],
+    "tail": ["$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BBAT", "$car_null00", "$ITPYK_TR_BB204"]
+  }
+]

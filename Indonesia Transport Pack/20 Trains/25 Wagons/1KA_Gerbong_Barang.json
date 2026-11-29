@@ -1,0 +1,776 @@
+[
+  //Containers Animation
+  {
+    "id":"$ITPYK_ANI_GDANIMTEMP",
+    "type":"template",
+    "frames": [
+      {"bmp": "anim_GD_Kont.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_Kont.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_Kont.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_Kont.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_Kont.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_Kont.png", "x": 52, "w": 5},
+      {"bmp": "anim_GD_Kont.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_Kont.png", "x": 52, "w": 5}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  
+  {
+    "id": "$ITPYK_ANI_GDANIM00",
+    "type": "animation",
+    "template":"$ITPYK_ANI_GDANIMTEMP",
+    "colors":[
+      "#118d57"
+    ]
+  },
+  {
+    "id": "$ITPYK_ANI_GDANIM01",
+    "type": "animation",
+    "template":"$ITPYK_ANI_GDANIMTEMP",
+    "colors":[
+      "#fc8642"
+    ]
+  },
+  {
+    "id": "$ITPYK_ANI_GDANIM02",
+    "type": "animation",
+    "template":"$ITPYK_ANI_GDANIMTEMP",
+    "colors":[
+      "#2f9a79"
+    ]
+  },
+  {
+    "id": "$ITPYK_ANI_GDANIM03",
+    "type": "animation",
+    "template":"$ITPYK_ANI_GDANIMTEMP",
+    "colors":[
+      "#b90000"
+    ]
+  },
+  {
+    "id": "$ITPYK_ANI_GDANIM04",
+    "type": "animation",
+    "template":"$ITPYK_ANI_GDANIMTEMP",
+    "colors":[
+      "#864343"
+    ]
+  },
+  {
+    "id": "$ITPYK_ANI_GDANIM05",
+    "type": "animation",
+    "template":"$ITPYK_ANI_GDANIMTEMP",
+    "colors":[
+      "#e3e3e3"
+    ]
+  },
+  {
+    "id": "$ITPYK_ANI_GDANIM06",
+    "type": "animation",
+    "template":"$ITPYK_ANI_GDANIMTEMP",
+    "colors":[
+      "#3c64b5"
+    ]
+  },
+  {
+    "id": "$ITPYK_ANI_GDANIM07",
+    "type": "animation",
+    "template":"$ITPYK_ANI_GDANIMTEMP",
+    "colors":[
+      "#eeeeee"
+    ]
+  },
+  {
+    "id": "$ITPYK_ANI_GDANIMBBD",
+    "type": "animation",
+    "template":"$ITPYK_ANI_GDANIMTEMP",
+    "colors":[
+      "#7e9fd4"
+    ]
+  },
+  //Cage
+  {
+    "id": "$ITPYK_ANI_GDCANIM00",
+    "type": "animation",
+    "frames": [
+      {"bmp": "anim_GD_cage.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_cage.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_cage.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_cage.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_cage.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_cage.png", "x": 52, "w": 5},
+      {"bmp": "anim_GD_cage.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_cage.png", "x": 52, "w": 5}
+    ],
+    "frames per animation":8,
+    "rotation aware": true,
+    "colors":[
+      "#0000b9"
+    ]
+  },
+  //BBD
+  {
+    "id": "$ITPYK_ANI_GDDANIMBBD",
+    "type": "animation",
+    "frames": [
+      {"bmp": "anim_GD_bbrd.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_bbrd.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_bbrd.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_bbrd.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_bbrd.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_bbrd.png", "x": 52, "w": 5},
+      {"bmp": "anim_GD_bbrd.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_bbrd.png", "x": 52, "w": 5}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  
+  //SMN
+  {
+    "id": "$ITPYK_ANI_GDDANIMSMN",
+    "type": "animation",
+    "frames": [
+      {"bmp": "anim_GD_Kont_smn.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_Kont_smn.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_Kont_smn.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_Kont_smn.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_Kont_smn.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_Kont_smn.png", "x": 52, "w": 5},
+      {"bmp": "anim_GD_Kont_smn.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_Kont_smn.png", "x": 52, "w": 5}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  //SMN TARP
+  {
+    "id": "$ITPYK_ANI_GDDANIMSMNT",
+    "type": "animation",
+    "frames": [
+      {"bmp": "anim_GD_tarps.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_tarps.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_tarps.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_tarps.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_tarps.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_tarps.png", "x": 52, "w": 5},
+      {"bmp": "anim_GD_tarps.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_tarps.png", "x": 52, "w": 5}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  //Coil
+  {
+    "id": "$ITPYK_ANI_GDDANIMCOIL",
+    "type": "animation",
+    "frames": [
+      {"bmp": "anim_GD_coil.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_coil.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_coil.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_coil.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_coil.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_coil.png", "x": 52, "w": 5},
+      {"bmp": "anim_GD_coil.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_coil.png", "x": 52, "w": 5}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  //Rails
+  {
+    "id": "$ITPYK_ANI_GDDANIMRAIL",
+    "type": "animation",
+    "frames": [
+      {"bmp": "anim_GD_rails.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_rails.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_rails.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_rails.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_rails.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_rails.png", "x": 52, "w": 5},
+      {"bmp": "anim_GD_rails.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_rails.png", "x": 52, "w": 5}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  //Galon
+  {
+    "id": "$ITPYK_ANI_GDDANIMGLN",
+    "type": "animation",
+    "frames": [
+      {"bmp": "anim_GD_gln.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_gln.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_gln.png", "x": 0, "w": 18},
+      {"bmp": "anim_GD_gln.png", "x": 18, "w": 18},
+      {"bmp": "anim_GD_gln.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_gln.png", "x": 52, "w": 5},
+      {"bmp": "anim_GD_gln.png", "x": 36, "w": 16},
+      {"bmp": "anim_GD_gln.png", "x": 52, "w": 5}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  
+  //Container Wagons
+  {
+    "id":"$ITPYK_TR_DKTEMP",
+    "type":"template",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "GF_DKONT.png", "x": 0, "w": 18},
+      {"bmp": "GF_DKONT.png", "x": 18, "w": 18},
+      {"bmp": "GF_DKONT.png", "x": 0, "w": 18},
+      {"bmp": "GF_DKONT.png", "x": 18, "w": 18},
+      {"bmp": "GF_DKONT.png", "x": 36, "w": 16},
+      {"bmp": "GF_DKONT.png", "x": 52, "w": 5, "handle x": -3},
+      {"bmp": "GF_DKONT.png", "x": 36, "w": 16},
+      {"bmp": "GF_DKONT.png", "x": 52, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "capacity": 0,
+    "chargeable": false,
+    "v2":[1,2,-1,0]
+  },
+  
+  {
+    "id": "$ITPYK_TR_DK1",
+    "type": "train car",
+    "template": "$ITPYK_TR_DKTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GDANIM00","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_DK2",
+    "type": "train car",
+    "template": "$ITPYK_TR_DKTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GDANIM01","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_DK3",
+    "type": "train car",
+    "template": "$ITPYK_TR_DKTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GDANIM02","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_DK4",
+    "type": "train car",
+    "template": "$ITPYK_TR_DKTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GDANIM03","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_DK5",
+    "type": "train car",
+    "template": "$ITPYK_TR_DKTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GDANIM04","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_DK6",
+    "type": "train car",
+    "template": "$ITPYK_TR_DKTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GDANIM05","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_DK7",
+    "type": "train car",
+    "template": "$ITPYK_TR_DKTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GDANIM06","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_DK8",
+    "type": "train car",
+    "template": "$ITPYK_TR_DKTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GDANIM07","x": -14},
+      {"id": "$ITPYK_ANI_GDCANIM00","x": -14}
+    ]
+  },
+  //Babarendek
+  {
+    "id": "$ITPYK_TR_DBBD",
+    "type": "train car",
+    "template": "$ITPYK_TR_DKTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GDANIMBBD","x": -14},
+      {"id": "$ITPYK_ANI_GDDANIMBBD","x": -14}
+    ]
+  },
+  
+  //Semen Kontainer
+  {
+    "id": "$ITPYK_TR_SMN",
+    "type": "train car",
+    "template": "$ITPYK_TR_DKTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GDDANIMSMN","x": -14}
+    ]
+  },
+  //Semen Terpal
+  {
+    "id": "$ITPYK_TR_SMNT",
+    "type": "train car",
+    "template": "$ITPYK_TR_DKTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GDDANIMSMNT","x": -14}
+    ]
+  },
+  //Coil
+  {
+    "id": "$ITPYK_TR_COIL",
+    "type": "train car",
+    "template": "$ITPYK_TR_DKTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GDDANIMCOIL","x": -14}
+    ]
+  },
+  //Rails
+  {
+    "id": "$ITPYK_TR_RAIL",
+    "type": "train car",
+    "template": "$ITPYK_TR_DKTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GDDANIMRAIL","x": -14}
+    ]
+  },
+  //GALON
+  {
+    "id": "$ITPYK_TR_GLN",
+    "type": "train car",
+    "template": "$ITPYK_TR_DKTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GDDANIMGLN","x": -14}
+    ]
+  },
+  
+  {
+    "id": "$ITPYK_TR_BBAT",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "GF_BBBR.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "GF_BBBR.png", "x": 80, "w": 17},
+      {"bmp": "GF_BBBR.png", "x": 97, "w": 5, "handle x": -3},
+      {"bmp": "GF_BBBR.png", "x": 102, "w": 17},
+      {"bmp": "GF_BBBR.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "v2": [0, 2, -2, 1,  0, 0, 1, 0],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_BKRK",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "GF_BKRI.png", "count":4, "x": 0, "w": 18},
+      {"bmp": "GF_BKRI.png", "x": 72, "w": 16},
+      {"bmp": "GF_BKRI.png", "x": 88, "w": 5, "handle x": -3},
+      {"bmp": "GF_BKRI.png", "x": 93, "w": 16},
+      {"bmp": "GF_BKRI.png", "x": 109, "w": 5, "handle x": -3}
+    ],
+    "v2": [1, 2, 0, 1,  0, 0, 1, 0],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_BSMN",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "GF_BSMN.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "GF_BSMN.png", "x": 80, "w": 17},
+      {"bmp": "GF_BSMN.png", "x": 97, "w": 5, "handle x": -3},
+      {"bmp": "GF_BSMN.png", "x": 102, "w": 17},
+      {"bmp": "GF_BSMN.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "v2": [0, 2, -2, 0,  0, 0, 1, 0],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  
+  {
+    "id": "$ITPYK_TR_KMIN",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "GF_KPTM.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "GF_KPTM.png", "x": 80, "w": 16},
+      {"bmp": "GF_KPTM.png", "x": 96, "w": 5, "handle x": -3},
+      {"bmp": "GF_KPTM.png", "x": 101, "w": 16},
+      {"bmp": "GF_KPTM.png", "x": 117, "w": 5, "handle x": -3}
+    ],
+    "v2": [0, 2, -2, 0,  0, 0, 1, 0],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_KSEM",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "GF_KSMN.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "GF_KSMN.png", "x": 80, "w": 16},
+      {"bmp": "GF_KSMN.png", "x": 96, "w": 5, "handle x": -3},
+      {"bmp": "GF_KSMN.png", "x": 101, "w": 16},
+      {"bmp": "GF_KSMN.png", "x": 117, "w": 5, "handle x": -3}
+    ],
+    "v2": [0, 2, -2, 0,  0, 0, 1, 0],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_KMGR",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "GF_KMGR.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "GF_KMGR.png", "x": 80, "w": 16},
+      {"bmp": "GF_KMGR.png", "x": 96, "w": 5, "handle x": -3},
+      {"bmp": "GF_KMGR.png", "x": 101, "w": 16},
+      {"bmp": "GF_KMGR.png", "x": 117, "w": 5, "handle x": -3}
+    ],
+    "v2": [0, 2, -2, 0,  0, 0, 1, 0],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  
+  {
+    "id": "$ITPYK_ANI_GTANIM00",
+    "type": "animation",
+    "frames": [
+      {"bmp": "anim_GT_strip.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "anim_GT_strip.png", "x": 80, "w": 16},
+      {"bmp": "anim_GT_strip.png", "x": 96, "w": 5, "handle x": -3},
+      {"bmp": "anim_GT_strip.png", "x": 101, "w": 16},
+      {"bmp": "anim_GT_strip.png", "x": 117, "w": 5, "handle x": -3}
+    ],
+    "frames per animation":8,
+    "rotation aware": true,
+    "colors":[
+      "#49727a"
+    ]
+  },
+  {
+    "id": "$ITPYK_ANI_GTANIM01",
+    "type": "animation",
+    "frames": [
+      {"bmp": "anim_GT_strip.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "anim_GT_strip.png", "x": 80, "w": 16},
+      {"bmp": "anim_GT_strip.png", "x": 96, "w": 5, "handle x": -3},
+      {"bmp": "anim_GT_strip.png", "x": 101, "w": 16},
+      {"bmp": "anim_GT_strip.png", "x": 117, "w": 5, "handle x": -3}
+    ],
+    "frames per animation":8,
+    "rotation aware": true,
+    "colors":[
+      "#cc1e1e"
+    ]
+  },
+  {
+    "id": "$ITPYK_ANI_GTANIM02",
+    "type": "animation",
+    "frames": [
+      {"bmp": "anim_GT_pusri.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "anim_GT_pusri.png", "x": 80, "w": 16},
+      {"bmp": "anim_GT_pusri.png", "x": 96, "w": 5, "handle x": -3},
+      {"bmp": "anim_GT_pusri.png", "x": 101, "w": 16},
+      {"bmp": "anim_GT_pusri.png", "x": 117, "w": 5, "handle x": -3}
+    ],
+    "frames per animation":8,
+    "rotation aware": true
+  },
+  
+  {
+    "id":"$ITPYK_TR_DTTEMP",
+    "type":"template",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "GF_TGEN.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "GF_TGEN.png", "x": 80, "w": 16},
+      {"bmp": "GF_TGEN.png", "x": 96, "w": 5, "handle x": -3},
+      {"bmp": "GF_TGEN.png", "x": 101, "w": 16},
+      {"bmp": "GF_TGEN.png", "x": 117, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  
+  {
+    "id": "$ITPYK_TR_TGW",
+    "type": "train car",
+    "template": "$ITPYK_TR_DTTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GTANIM02","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_TNR",
+    "type": "train car",
+    "template": "$ITPYK_TR_DTTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GTANIM01","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_TDGGW",
+    "type": "train car",
+    "template": "$ITPYK_TR_DTTEMP",
+    "animation": [
+      {"id": "$ITPYK_ANI_GTANIM00","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_TSMN",
+    "type": "train car",
+    "template": "$ITPYK_TR_DTTEMP"
+  }
+]x": 102, "w": 17},
+      {"bmp": "Gerbong_Box_GW.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_TNR",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "Gerbong_Box_NR.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "Gerbong_Box_NR.png", "x": 80, "w": 17},
+      {"bmp": "Gerbong_Box_NR.png", "x": 97, "w": 5, "handle x": -3},
+      {"bmp": "Gerbong_Box_NR.png", "x": 102, "w": 17},
+      {"bmp": "Gerbong_Box_NR.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_TDGGW",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "Gerbong_Box_DGGW.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "Gerbong_Box_DGGW.png", "x": 80, "w": 17},
+      {"bmp": "Gerbong_Box_DGGW.png", "x": 97, "w": 5, "handle x": -3},
+      {"bmp": "Gerbong_Box_DGGW.png", "x": 102, "w": 17},
+      {"bmp": "Gerbong_Box_DGGW.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_TSMN",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "Gerbong_Box_Semen.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "Gerbong_Box_Semen.png", "x": 80, "w": 17},
+      {"bmp": "Gerbong_Box_Semen.png", "x": 97, "w": 5, "handle x": -3},
+      {"bmp": "Gerbong_Box_Semen.png", "x": 102, "w": 17},
+      {"bmp": "Gerbong_Box_Semen.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  }
+]18},
+      {"bmp": "GF_DKONT.png", "x": 18, "w": 18},
+      {"bmp": "GF_DKONT.png", "x": 36, "w": 16},
+      {"bmp": "GF_DKONT.png", "x": 52, "w": 5, "handle x": -3},
+      {"bmp": "GF_DKONT.png", "x": 36, "w": 16},
+      {"bmp": "GF_DKONT.png", "x": 52, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "v2":[1,2,0,1],
+    "animation": [
+      {"id": "$ITPYK_ANI_GDANIM00","x": -14},
+      {"id": "$ITPYK_ANI_GDANIM01","x": -14}
+    ],
+    "chargeable": false,
+    "capacity": 0
+  },
+  {
+    "id": "$ITPYK_TR_DK8",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "GF_DKONT.png", "x": 0, "w": 18},
+      {"bmp": "GF_DKONT.png", "x": 18, "w": 18},
+      {"bmp": "GF_DKONT.png", "x": 0, "w": 18},
+      {"bmp": "GF_DKONT.png", "x": 18, "w": 18},
+      {"bmp": "GF_DKONT.png", "x": 36, "w": 16},
+      {"bmp": "GF_DKONT.png", "x": 52, "w": 5, "handle x": -3},
+      {"bmp": "GF_DKONT.png", "x": 36, "w": 16},
+      {"bmp": "GF_DKONT.png", "x": 52, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "v2":[1,2,0,1],
+    "animation": [
+      {"id": "$ITPYK_ANI_GDANIM00","x": -14},
+      {"id": "$ITPYK_ANI_GDANIM01","x": -14}
+    ],
+    "chargeable": false,
+    "capacity": 0
+  },
+  {
+    "id": "$ITPYK_TR_DBBD",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "Gerbong_BABARENDEK.png", "x": 0, "w": 18},
+      {"bmp": "Gerbong_BABARENDEK.png", "x": 18, "w": 18},
+      {"bmp": "Gerbong_BABARENDEK.png", "x": 0, "w": 18},
+      {"bmp": "Gerbong_BABARENDEK.png", "x": 18, "w": 18},
+      {"bmp": "Gerbong_BABARENDEK.png", "x": 36, "w": 16},
+      {"bmp": "Gerbong_BABARENDEK.png", "x": 52, "w": 5, "handle x": -3},
+      {"bmp": "Gerbong_BABARENDEK.png", "x": 36, "w": 16},
+      {"bmp": "Gerbong_BABARENDEK.png", "x": 52, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "v2":[1,2,0,1],
+    "chargeable": false,
+    "capacity": 0
+  },
+  
+  {
+    "id": "$ITPYK_TR_BBAT",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "Gerbong_KKBW_BBR.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "Gerbong_KKBW_BBR.png", "x": 80, "w": 17},
+      {"bmp": "Gerbong_KKBW_BBR.png", "x": 97, "w": 5, "handle x": -3},
+      {"bmp": "Gerbong_KKBW_BBR.png", "x": 102, "w": 17},
+      {"bmp": "Gerbong_KKBW_BBR.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_BKRK",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "Gerbong_KKBW_KRI.png", "count":4, "x": 0, "w": 18},
+      {"bmp": "Gerbong_KKBW_KRI.png", "x": 80, "w": 17},
+      {"bmp": "Gerbong_KKBW_KRI.png", "x": 97, "w": 5, "handle x": -3},
+      {"bmp": "Gerbong_KKBW_KRI.png", "x": 102, "w": 17},
+      {"bmp": "Gerbong_KKBW_KRI.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_BSMN",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "Gerbong_KB_SMN.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "Gerbong_KB_SMN.png", "x": 80, "w": 17},
+      {"bmp": "Gerbong_KB_SMN.png", "x": 97, "w": 5, "handle x": -3},
+      {"bmp": "Gerbong_KB_SMN.png", "x": 102, "w": 17},
+      {"bmp": "Gerbong_KB_SMN.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  
+  {
+    "id": "$ITPYK_TR_KMIN",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "Gerbong_Ketel.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "Gerbong_Ketel.png", "x": 80, "w": 17},
+      {"bmp": "Gerbong_Ketel.png", "x": 97, "w": 5, "handle x": -3},
+      {"bmp": "Gerbong_Ketel.png", "x": 102, "w": 17},
+      {"bmp": "Gerbong_Ketel.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_KSEM",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "Gerbong_KT_SMN.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "Gerbong_KT_SMN.png", "x": 80, "w": 17},
+      {"bmp": "Gerbong_KT_SMN.png", "x": 97, "w": 5, "handle x": -3},
+      {"bmp": "Gerbong_KT_SMN.png", "x": 102, "w": 17},
+      {"bmp": "Gerbong_KT_SMN.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  
+  {
+    "id": "$ITPYK_TR_TGW",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "Gerbong_Box_GW.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "Gerbong_Box_GW.png", "x": 80, "w": 17},
+      {"bmp": "Gerbong_Box_GW.png", "x": 97, "w": 5, "handle x": -3},
+      {"bmp": "Gerbong_Box_GW.png", "x": 102, "w": 17},
+      {"bmp": "Gerbong_Box_GW.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_TNR",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "Gerbong_Box_NR.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "Gerbong_Box_NR.png", "x": 80, "w": 17},
+      {"bmp": "Gerbong_Box_NR.png", "x": 97, "w": 5, "handle x": -3},
+      {"bmp": "Gerbong_Box_NR.png", "x": 102, "w": 17},
+      {"bmp": "Gerbong_Box_NR.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_TDGGW",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "Gerbong_Box_DGGW.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "Gerbong_Box_DGGW.png", "x": 80, "w": 17},
+      {"bmp": "Gerbong_Box_DGGW.png", "x": 97, "w": 5, "handle x": -3},
+      {"bmp": "Gerbong_Box_DGGW.png", "x": 102, "w": 17},
+      {"bmp": "Gerbong_Box_DGGW.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_TSMN",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERBAR01",
+    "frames": [
+      {"bmp": "Gerbong_Box_Semen.png", "count":4, "x": 0, "w": 20},
+      {"bmp": "Gerbong_Box_Semen.png", "x": 80, "w": 17},
+      {"bmp": "Gerbong_Box_Semen.png", "x": 97, "w": 5, "handle x": -3},
+      {"bmp": "Gerbong_Box_Semen.png", "x": 102, "w": 17},
+      {"bmp": "Gerbong_Box_Semen.png", "x": 119, "w": 5, "handle x": -3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  }
+]

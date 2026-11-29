@@ -1,0 +1,595 @@
+[
+  {
+    "id":"$ITPYK_TR_B25",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":1.5,
+    "frames":[
+      {"bmp":"B25.png","count":4,"w":18},
+      {"bmp":"B25.png","w":17,"x":72},
+      {"bmp":"B25.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"B25.png","w":17,"x":94},
+      {"bmp":"B25.png","w":5,"x":111,"handle x":-3}
+    ],
+    "v2": [1, 2, -1, 0,  0, 0, 1, 0],
+    "animation":[
+      {"id":"$ITPYK_ANI_B25S","x":-15},
+      {"id":"$ITPYK_ANI_SMS","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_B51",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":1.5,
+    "frames":[
+      {"bmp":"B51.png","count":4,"w":18},
+      {"bmp":"B51.png","w":17,"x":72},
+      {"bmp":"B51.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"B51.png","w":17,"x":94},
+      {"bmp":"B51.png","w":5,"x":111,"handle x":-3}
+    ],
+    "v2": [1, 2, -1, 0,  0, 0, 1, 0],
+    "animation":[
+      {"id":"$ITPYK_ANI_B51S","x":-15},
+      {"id":"$ITPYK_ANI_SMS","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_B51t",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":1.7,
+    "frames":[
+      {"bmp":"B51t.png","count":4,"w":20},
+      {"bmp":"B51t.png","w":17,"x":80},
+      {"bmp":"B51t.png","w":5,"x":97,"handle x":-3},
+      {"bmp":"B51t.png","w":17,"x":102},
+      {"bmp":"B51t.png","w":5,"x":119,"handle x":-3}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_C12",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":1.5,
+    "frames":[
+      {"bmp":"C12.png","count":4,"w":18},
+      {"bmp":"C12.png","w":17,"x":72},
+      {"bmp":"C12.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"C12.png","w":17,"x":94},
+      {"bmp":"C12.png","w":5,"x":111,"handle x":-3}
+    ],
+    "v2": [1, 2, -1, 0,  0, 0, 1, 0],
+    "animation":[
+      {"id":"$ITPYK_ANI_C12S","x":-15},
+      {"id":"$ITPYK_ANI_SMS","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_D14",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":1.7,
+    "frames":[
+      {"bmp":"D14.png","count":4,"w":20},
+      {"bmp":"D14.png","w":17,"x":80},
+      {"bmp":"D14.png","w":5,"x":97,"handle x":-3},
+      {"bmp":"D14.png","w":17,"x":102},
+      {"bmp":"D14.png","w":5,"x":119,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_D14S","x":-15},
+      {"id":"$ITPYK_ANI_SML","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_E10",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":1.7,
+    "frames":[
+      {"bmp":"E10.png","count":4,"w":20},
+      {"bmp":"E10.png","w":17,"x":80},
+      {"bmp":"E10.png","w":5,"x":97,"handle x":-3},
+      {"bmp":"E10.png","w":17,"x":102},
+      {"bmp":"E10.png","w":5,"x":119,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_E10S","x":-15},
+      {"id":"$ITPYK_ANI_SML","x":-15}
+    ]
+  },
+  
+  {
+    "id":"$ITPYK_TR_BB200",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2,
+    "frames":[
+      {"bmp":"BB200.png","count":4,"w":20},
+      {"bmp":"BB200.png","w":16,"x":80},
+      {"bmp":"BB200.png","w":5,"x":96,"handle x":-3},
+      {"bmp":"BB200.png","w":16,"x":101},
+      {"bmp":"BB200.png","w":5,"x":117,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_BB200","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_BB201",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2,
+    "frames":[
+      {"bmp":"BB201.png","count":4,"w":20},
+      {"bmp":"BB201.png","w":16,"x":80},
+      {"bmp":"BB201.png","w":5,"x":96,"handle x":-3},
+      {"bmp":"BB201.png","w":16,"x":101},
+      {"bmp":"BB201.png","w":5,"x":117,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_BB200","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_BB202",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":1.8,
+    "frames":[
+      {"bmp":"BB202.png","count":4,"w":18},
+      {"bmp":"BB202.png","w":17,"x":72},
+      {"bmp":"BB202.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"BB202.png","w":17,"x":94},
+      {"bmp":"BB202.png","w":5,"x":111,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_BB202","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_BB203",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":1.7,
+    "frames":[
+      {"bmp":"BB203.png","count":4,"w":20},
+      {"bmp":"BB203.png","w":17,"x":80},
+      {"bmp":"BB203.png","w":5,"x":97,"handle x":-3},
+      {"bmp":"BB203.png","w":17,"x":102},
+      {"bmp":"BB203.png","w":5,"x":119,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_CC201","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_BB204",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":1.4,
+    "frames":[
+      {"bmp":"BB204.png","count":4,"w":18},
+      {"bmp":"BB204.png","w":17,"x":72},
+      {"bmp":"BB204.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"BB204.png","w":17,"x":94},
+      {"bmp":"BB204.png","w":5,"x":111,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_BB302","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_BB300",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":1.7,
+    "v2":[1,3,-2,2],
+    "frames":[
+      {"bmp":"BB300.png","count":4,"w":18},
+      {"bmp":"BB300.png","w":17,"x":72},
+      {"bmp":"BB300.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"BB300.png","w":17,"x":94},
+      {"bmp":"BB300.png","w":5,"x":111,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_BB300","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_BB301",
+    "type":"train car",
+    "frames":[
+      {"bmp":"BB301.png","count":4,"w":18},
+      {"bmp":"BB301.png","w":17,"x":72},
+      {"bmp":"BB301.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"BB301.png","w":17,"x":94},
+      {"bmp":"BB301.png","w":5,"x":111,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_BB304","x":-15}
+    ],
+    "speed":2,
+    "template":"$ITPYK_TEMP_LOKO01"
+  },
+  {
+    "id":"$ITPYK_TR_BB302",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":1.8,
+    "frames":[
+      {"bmp":"BB302.png","count":4,"w":18},
+      {"bmp":"BB302.png","w":17,"x":72},
+      {"bmp":"BB302.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"BB302.png","w":17,"x":94},
+      {"bmp":"BB302.png","w":5,"x":111,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_BB302","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_BB302V",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":1.8,
+    "frames":[
+      {"bmp":"BB302V.png","count":4,"w":18},
+      {"bmp":"BB302V.png","w":17,"x":72},
+      {"bmp":"BB302V.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"BB302V.png","w":17,"x":94},
+      {"bmp":"BB302V.png","w":5,"x":111,"handle x":-3}
+    ],
+    "animation":[{
+      "id":"$ITPYK_ANI_BB302","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_BB303",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":1.7,
+    "frames":[
+      {"bmp":"BB303.png","count":4,"w":18},
+      {"bmp":"BB303.png","w":17,"x":72},
+      {"bmp":"BB303.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"BB303.png","w":17,"x":94},
+      {"bmp":"BB303.png","w":5,"x":111,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_BB302","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_BB304",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2,
+    "frames":[
+      {"bmp":"BB304.png","count":4,"w":18},
+      {"bmp":"BB304.png","w":17,"x":72},
+      {"bmp":"BB304.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"BB304.png","w":17,"x":94},
+      {"bmp":"BB304.png","w":5,"x":111,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_BB304","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_BB304M",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2,
+    "frames":[
+      {"bmp":"BB304M.png","count":4,"w":18},
+      {"bmp":"BB304M.png","w":17,"x":72},
+      {"bmp":"BB304M.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"BB304M.png","w":17,"x":94},
+      {"bmp":"BB304M.png","w":5,"x":111,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_BB304","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_BB305JR",
+    "type":"train car",
+    "frames":[
+      {"bmp":"BB305JR.png","count":4,"w":18},
+      {"bmp":"BB305JR.png","w":17,"x":72},
+      {"bmp":"BB305JR.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"BB305JR.png","w":17,"x":94},
+      {"bmp":"BB305JR.png","w":5,"x":111,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_BB302","x":-15}
+    ],
+    "speed":1.3,
+    "template":"$ITPYK_TEMP_LOKO01"
+  },
+  {
+    "id":"$ITPYK_TR_BB305CFD",
+    "type":"train car",
+    "frames":[
+      {"bmp":"BB305CFD.png","count":4,"w":18},
+      {"bmp":"BB305CFD.png","w":17,"x":72},
+      {"bmp":"BB305CFD.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"BB305CFD.png","w":17,"x":94},
+      {"bmp":"BB305CFD.png","w":5,"x":111,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_BB302","x":-15}
+    ],
+    "speed":1.3,
+    "template":"$ITPYK_TEMP_LOKO01"
+  },
+  {
+    "id":"$ITPYK_TR_BB306",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":1.5,
+    "frames":[
+      {"bmp":"BB306.png","count":4,"w":18},
+      {"bmp":"BB306.png","w":17,"x":72},
+      {"bmp":"BB306.png","w":5,"x":89,"handle x":-3},
+      {"bmp":"BB306.png","w":17,"x":94},
+      {"bmp":"BB306.png","w":5,"x":111,"handle x":-3}
+    ],
+    "v2": [1, 2, -1, 0,  0, 0, 1, 0],
+    "animation":[
+      {"id":"$ITPYK_ANI_BB302","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_CC200",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2,
+    "frames":[
+      {"bmp":"CC200.png","count":4,"w":22},
+      {"bmp":"CC200.png","w":17,"x":88},
+      {"bmp":"CC200.png","w":5,"x":105,"handle x":-3},
+      {"bmp":"CC200.png","w":17,"x":110},
+      {"bmp":"CC200.png","w":5,"x":127,"handle x":-3}
+    ],
+    "v2":[-1,2,-3,0],
+    "animation":[
+      {"id":"$ITPYK_ANI_CC200","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_CC201",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2,
+    "frames":[
+      {"bmp":"CC201.png","count":4,"w":20},
+      {"bmp":"CC201.png","w":17,"x":80},
+      {"bmp":"CC201.png","w":5,"x":97,"handle x":-3},
+      {"bmp":"CC201.png","w":17,"x":102},
+      {"bmp":"CC201.png","w":5,"x":119,"handle x":-3,"handle y":-3},
+      {"bmp":"CC201.png","count":2,"w":20,"x":40},
+      {"bmp":"CC201.png","count":2,"w":20},
+      {"bmp":"CC201.png","w":17,"x":102},
+      {"bmp":"CC201.png","w":5,"x":119,"handle x":-3,"handle y":-3},
+      {"bmp":"CC201.png","w":17,"x":80},
+      {"bmp":"CC201.png","w":5,"x":97,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_CC201","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_CC201V",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2,
+    "frames":[
+      {"bmp":"CC201V.png","count":4,"w":20},
+      {"bmp":"CC201V.png","w":17,"x":80},
+      {"bmp":"CC201V.png","w":5,"x":97,"handle x":-3},
+      {"bmp":"CC201V.png","w":17,"x":102},
+      {"bmp":"CC201V.png","w":5,"x":119,"handle x":-3,"handle y":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_CC201","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_CC201R",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2,
+    "frames":[
+      {"bmp":"CC201RnB.png","count":4,"w":20},
+      {"bmp":"CC201RnB.png","w":17,"x":80},
+      {"bmp":"CC201RnB.png","w":5,"x":97,"handle x":-3},
+      {"bmp":"CC201RnB.png","w":17,"x":102},
+      {"bmp":"CC201RnB.png","w":5,"x":119,"handle x":-3,"handle y":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_CC203","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_CC202",
+    "type":"train car",
+    "frames":[
+      {"bmp":"CC202.png","count":4,"w":22},
+      {"bmp":"CC202.png","w":17,"x":88},
+      {"bmp":"CC202.png","w":5,"x":105,"handle x":-3},
+      {"bmp":"CC202.png","w":17,"x":110},
+      {"bmp":"CC202.png","w":5,"x":127,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_CC202","x":-15}
+    ],
+    "speed":1.6,
+    "template":"$ITPYK_TEMP_LOKO01",
+    "v2":[-1,2,-3,0]
+  },
+  {
+    "id":"$ITPYK_TR_CC203",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2,
+    "frames":[
+      {"bmp":"CC203.png","count":4,"w":20},
+      {"bmp":"CC203.png","w":17,"x":80},
+      {"bmp":"CC203.png","w":5,"x":97,"handle x":-3},
+      {"bmp":"CC203.png","w":17,"x":102},
+      {"bmp":"CC203.png","w":5,"x":119,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_CC203","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_CC203B",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2,
+    "frames":[
+      {"bmp":"CC204.png","count":4,"w":20},
+      {"bmp":"CC204.png","w":17,"x":80},
+      {"bmp":"CC204.png","w":5,"x":97,"handle x":-3},
+      {"bmp":"CC204.png","w":17,"x":102},
+      {"bmp":"CC204.png","w":5,"x":119,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_CC203","x":-15}
+    ]
+  },
+  {
+    "id":"$K012_TR_CC203_KERTAS",
+    "type":"train car",
+    "frames":[
+      {"bmp":"CC203PTTEL.png","count":4,"w":20},
+      {"bmp":"CC203PTTEL.png","w":17,"x":80},
+      {"bmp":"CC203PTTEL.png","w":5,"x":97,"handle x":-3},
+      {"bmp":"CC203PTTEL.png","w":17,"x":102},
+      {"bmp":"CC203PTTEL.png","w":5,"x":119,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_CC203","x":-15}
+    ],
+    "speed":2,
+    "template":"$ITPYK_TEMP_LOKO01"
+  },
+  {
+    "id":"$ITPYK_TR_CC204",
+    "type":"train car",
+    "frames":[
+      {"bmp":"CC204.png","count":4,"w":20},
+      {"bmp":"CC204.png","w":17,"x":80},
+      {"bmp":"CC204.png","w":5,"x":97,"handle x":-3},
+      {"bmp":"CC204.png","w":17,"x":102},
+      {"bmp":"CC204.png","w":5,"x":119,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_CC203","x":-15}
+    ],
+    "frames per variant":8,
+    "template":"$ITPYK_TEMP_LOKO01"
+  },
+  {
+    "id":"$ITPYK_TR_CC205",
+    "type":"train car",
+    "frames":[
+      {"bmp":"CC205.png","count":4,"w":22},
+      {"bmp":"CC205.png","w":17,"x":88},
+      {"bmp":"CC205.png","w":5,"x":105,"handle x":-3},
+      {"bmp":"CC205.png","w":17,"x":110},
+      {"bmp":"CC205.png","w":5,"x":127,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_CC205","x":-15}
+    ],
+    "speed":2.2,
+    "template":"$ITPYK_TEMP_LOKO01",
+    "v2":[-2,1,-2,-1]
+  },
+  {
+    "id":"$ITPYK_TR_CC206",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2.2,
+    "frames":[
+      {"bmp":"CC206.png","count":4,"w":21},
+      {"bmp":"CC206.png","w":17,"x":84},
+      {"bmp":"CC206.png","w":5,"x":101,"handle x":-3},
+      {"bmp":"CC206.png","w":17,"x":106},
+      {"bmp":"CC206.png","w":5,"x":123,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_CC206","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_CC207",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2.2,
+    "frames":[
+      {"bmp":"CC207.png","count":4,"w":21},
+      {"bmp":"CC207.png","w":17,"x":84},
+      {"bmp":"CC207.png","w":5,"x":101,"handle x":-3},
+      {"bmp":"CC207.png","w":17,"x":106},
+      {"bmp":"CC207.png","w":5,"x":123,"handle x":-3}
+    ],
+    "animation":[
+      {"id":"$ITPYK_ANI_CC206","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_CC300",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2.2,
+    "frames":[
+      {"bmp":"CC300.png","count":4,"w":22},
+      {"bmp":"CC300.png","w":17,"x":88},
+      {"bmp":"CC300.png","w":5,"x":105,"handle x":-3},
+      {"bmp":"CC300.png","w":17,"x":110},
+      {"bmp":"CC300.png","w":5,"x":127,"handle x":-3},
+      {"bmp":"CC300B.png","count":4,"w":22},
+      {"bmp":"CC300B.png","w":17,"x":88},
+      {"bmp":"CC300B.png","w":5,"x":105,"handle x":-3},
+      {"bmp":"CC300B.png","w":17,"x":110},
+      {"bmp":"CC300B.png","w":5,"x":127,"handle x":-3}
+    ],
+    "v2":[-1,2,-3,0],
+    "animation":[
+      {"id":"$ITPYK_ANI_CC300","x":-15}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_ESS3200",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2.2,
+    "frames":[
+      {"bmp":"ESS3200.png","count":4,"w":21},
+      {"bmp":"ESS3200.png","w":17,"x":84},
+      {"bmp":"ESS3200.png","w":5,"x":101,"handle x":-3},
+      {"bmp":"ESS3200.png","w":17,"x":106},
+      {"bmp":"ESS3200.png","w":5,"x":123,"handle x":-3}
+    ]
+  },
+  {
+    "id":"$ITPYK_TR_ESS3000",
+    "type":"train car",
+    "template":"$ITPYK_TEMP_LOKO01",
+    "speed":2.2,
+    "frames":[
+      {"bmp":"ESS3000.png","count":4,"w":21},
+      {"bmp":"ESS3000.png","w":17,"x":84},
+      {"bmp":"ESS3000.png","w":5,"x":101,"handle x":-3},
+      {"bmp":"ESS3000.png","w":17,"x":106},
+      {"bmp":"ESS3000.png","w":5,"x":123,"handle x":-3}
+    ]
+  }
+]

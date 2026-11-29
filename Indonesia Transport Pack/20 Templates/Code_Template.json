@@ -1,0 +1,94 @@
+[
+  {
+    "id": "$ITPYK_TEMP_GAUGE",
+    "type": "template",
+    "allocate flag":"ITPYK",
+    "flag normal": false,
+    "flag train": true,
+    "flag ITPYK":true,
+    "required flag normal": false,
+    "required flag train": true,
+    "x flags": {
+      "flag normal": true,
+      "flag train": true
+    }
+  },
+  {
+    "id": "$ITPYK_TEMP_REQ00",
+    "type": "template",
+    "requirements": [
+      {
+        "type": "HABITANT_COUNT",
+        "count": 1024
+      },
+      {
+        "type": "RANK",
+        "id": "$rnk_town_medium"
+      }
+    ]
+  },
+  {
+    "id": "$ITPYK_TEMP_TRN01",
+    "type": "template",
+    "template": "$ITPYK_TEMP_GAUGE",
+    "moveable": false,
+    "chargeable": false,
+    "v2": [-2, 0, 0, 2]
+  },
+  {
+    "id": "$ITPYK_TEMP_MTSP",
+    "type": "template",
+    "capacity": 100,
+    "meta":{"tags":{"short_distance_passenger_train":{}}}
+  },
+  {
+    "id": "$ITPYK_TEMP_MTLP",
+    "type": "template",
+    "capacity": 200,
+    "meta": {"tags": {"long_distance_passenger_train": {}}}
+  },
+  {
+    "id": "$ITPYK_TEMP_MTFR",
+    "type": "template",
+    "capacity": 200,
+    "meta": {"tags": {"freight_train": {}}}
+  }
+]t_train": {}}}
+  }
+]0000,
+    "meta": {"tags": {"freight_train": {}}}
+  }
+]r": 0,
+    "draw ground": true,
+    "needs road": false,
+    "influence passenger train": 25,
+    "capacity": 0,
+    "rotation aware": true,
+    "meta": {"tags": {"short_distance_passenger_train_station": {}}}
+  }
+]d": "$ITPYK_TEMP_SPWN00",
+    "type": "template",
+    "category": "$ITPYK_CAT_SPW01",
+    "template": "$ITPYK_TEMP_REQ00",
+    "price": 5000,
+    "price factor": 1,
+    "build time": 5,
+    "power": 0,
+    "water": 0,
+    "draw ground": true,
+    "needs road": false,
+    "influence passenger train": 25,
+    "capacity": 0,
+    "rotation aware": true,
+    "meta": {"tags": {"short_distance_passenger_train_station": {}}}
+  }
+]   "power": 0,
+    "water": 0,
+    "draw ground": true,
+    "needs road": false,
+    "influence passenger train": 25,
+    "capacity": 0,
+    "rotation aware": true,
+    "meta": {"tags": {"short_distance_passenger_train_station": {}}}
+  }
+]

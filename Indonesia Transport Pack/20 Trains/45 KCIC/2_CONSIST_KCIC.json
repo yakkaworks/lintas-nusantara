@@ -1,0 +1,88 @@
+[
+  {
+    "id": "$ITPYK_TR_C400AFK",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KCIC_400AF_LOK.png","count": 2,"w": 20,"x":40},
+      {"bmp": "KCIC_400AF_LOK.png","count": 2,"w": 20},
+      {"bmp": "KCIC_400AF_LOK.png","w": 17,"x": 102},
+      {"bmp": "KCIC_400AF_LOK.png","w": 5,"x": 119,"handle x":-3},
+      {"bmp": "KCIC_400AF_LOK.png","w": 17,"x": 80},
+      {"bmp": "KCIC_400AF_LOK.png","w": 5,"x": 97,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KCICT","x": -14}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_C400AFG",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KCIC_400AF_GER.png","count": 4,"w": 20},
+      {"bmp": "KCIC_400AF_GER.png","w": 17,"x": 80},
+      {"bmp": "KCIC_400AF_GER.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KCIC_400AF_GER.png","w": 17,"x": 102},
+      {"bmp": "KCIC_400AF_GER.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KCICM","x": -14,"y":-1}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  {
+    "id": "$ITPYK_TR_C400AFGP",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_KRGER01",
+    "frames": [
+      {"bmp": "KCIC_400AF_GERP.png","count": 4,"w": 20},
+      {"bmp": "KCIC_400AF_GERP.png","w": 17,"x": 80},
+      {"bmp": "KCIC_400AF_GERP.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KCIC_400AF_GERP.png","w": 17,"x": 102},
+      {"bmp": "KCIC_400AF_GERP.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KCICM","x": -14,"y":1}],
+    "frames per variant": 8,
+    "chargeable": false,
+    "capacity": 80
+  },
+  
+  {
+    "id": "$ITPYK_MU_K400AF",
+    "type": "train car",
+    "speed": 7.12,
+    "frames": [
+      {"bmp": "KCIC_400AF_LOK.png","count": 4,"w": 20},
+      {"bmp": "KCIC_400AF_LOK.png","w": 17,"x": 80},
+      {"bmp": "KCIC_400AF_LOK.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KCIC_400AF_LOK.png","w": 17,"x": 102},
+      {"bmp": "KCIC_400AF_LOK.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KCICH","x": -15}],
+    "frames per variant": 8,
+    "template": ["$ITPYK_TEMP_KRGER01","$ITPYK_TEMP_MTLP"],
+
+    "tail": ["$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFGP","$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFGP","$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFGP","$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFGP","$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFK"]
+  },
+  {
+    "id": "$ITPYK_MU_K400AFD",
+    "type": "train car",
+    "speed": 7,
+    "frames": [
+      {"bmp": "KCIC_400AF_LOK.png","count": 4,"w": 20},
+      {"bmp": "KCIC_400AF_LOK.png","w": 17,"x": 80},
+      {"bmp": "KCIC_400AF_LOK.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "KCIC_400AF_LOK.png","w": 17,"x": 102},
+      {"bmp": "KCIC_400AF_LOK.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "animation": [{"id": "$ITPYK_ANI_KCICH","x": -15}],
+    "frames per variant": 8,
+    "template": ["$ITPYK_TEMP_KRGER01","$ITPYK_TEMP_MTLP"],
+
+    "tail": ["$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFGP","$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFGP","$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFGP","$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFGP","$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFK","$car_null00","$ITPYK_MU_K400AF","$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFGP","$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFGP","$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFGP","$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFGP","$car_null00","$ITPYK_TR_C400AFG","$car_null00","$ITPYK_TR_C400AFK"]
+  }
+]r_null00","$ITPYK_TR_C400AFK"]
+  }
+]

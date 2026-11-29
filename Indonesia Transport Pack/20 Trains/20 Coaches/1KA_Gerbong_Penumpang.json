@@ -1,0 +1,713 @@
+[
+  //KA Penumpang
+  
+  //test
+  {
+    "id": "$ITPYK_TR_TEST01",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "k320t.png","count": 2,"w": 20,"h":17,"y":0},
+      {"bmp": "k320t.png","count": 2,"w": 20,"h":17,"y":17},
+      {"bmp": "k320t.png","w": 17,"h":17,"x": 40,"y":0},
+      {"bmp": "k320t.png","w": 5,"h":17,"x": 57,"handle x":-3,"y":0},
+      {"bmp": "k320t.png","w": 17,"h":17,"x": 40,"y":17},
+      {"bmp": "k320t.png","w": 5,"h":17,"x": 57,"handle x":-3,"y":17}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_TEST02",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "k320t.png","count": 2,"w": 20,"h":17,"y":17},
+      {"bmp": "k320t.png","count": 2,"w": 20,"h":17,"y":0},
+      {"bmp": "k320t.png","w": 17,"h":17,"x": 40,"y":17},
+      {"bmp": "k320t.png","w": 5,"h":17,"x": 57,"handle x":-3,"y":17},
+      {"bmp": "k320t.png","w": 17,"h":17,"x": 40,"y":0},
+      {"bmp": "k320t.png","w": 5,"h":17,"x": 57,"handle x":-3,"y":0}
+
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  
+  //Livery Pecut
+  {
+    "id": "$ITPYK_TR_K3L16",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2016_K3.png","count": 4,"w": 20},
+      {"bmp": "GL2016_K3.png","w": 17,"x": 80},
+      {"bmp": "GL2016_K3.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2016_K3.png","w": 17,"x": 102},
+      {"bmp": "GL2016_K3.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_BL16",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2016_B.png","count": 4,"w": 20},
+      {"bmp": "GL2016_B.png","w": 17,"x": 80},
+      {"bmp": "GL2016_B.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2016_B.png","w": 17,"x": 102},
+      {"bmp": "GL2016_B.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PBAG","x": -14}
+    ]
+  },
+  //Livery Pita
+  {
+    "id": "$ITPYK_TR_K3L20",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2020_K3.png","count": 4,"w": 20},
+      {"bmp": "GL2020_K3.png","w": 17,"x": 80},
+      {"bmp": "GL2020_K3.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2020_K3.png","w": 17,"x": 102},
+      {"bmp": "GL2020_K3.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_BL20",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2020_B.png","count": 4,"w": 20},
+      {"bmp": "GL2020_B.png","w": 17,"x": 80},
+      {"bmp": "GL2020_B.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2020_B.png","w": 17,"x": 102},
+      {"bmp": "GL2020_B.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PBAG","x": -14}
+    ]
+  },
+  //Livery Stainless
+  {
+    "id": "$ITPYK_TR_K3L22",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2022_K1.png","count": 4,"w": 20},
+      {"bmp": "GL2022_K1.png","w": 17,"x": 80},
+      {"bmp": "GL2022_K1.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2022_K1.png","w": 17,"x": 102},
+      {"bmp": "GL2022_K1.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAGNG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_BL22",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2022_P.png","count": 4,"w": 20},
+      {"bmp": "GL2022_P.png","w": 17,"x": 80},
+      {"bmp": "GL2022_P.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2022_P.png","w": 17,"x": 102},
+      {"bmp": "GL2022_P.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PBAGST","x": -14}
+    ]
+  },
+  //Livery Nutrisari
+  {
+    "id": "$ITPYK_TR_K3L10",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2010_K3.png","count": 4,"w": 20},
+      {"bmp": "GL2010_K3.png","w": 17,"x": 80},
+      {"bmp": "GL2010_K3.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2010_K3.png","w": 17,"x": 102},
+      {"bmp": "GL2010_K3.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_K3L08",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2010_K3NUTRI.png","count": 4,"w": 20},
+      {"bmp": "GL2010_K3NUTRI.png","w": 17,"x": 80},
+      {"bmp": "GL2010_K3NUTRI.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2010_K3NUTRI.png","w": 17,"x": 102},
+      {"bmp": "GL2010_K3NUTRI.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_BL10",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2010_B.png","count": 4,"w": 20},
+      {"bmp": "GL2010_B.png","w": 17,"x": 80},
+      {"bmp": "GL2010_B.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2010_B.png","w": 17,"x": 102},
+      {"bmp": "GL2010_B.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PBAG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_BL14",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2014_B.png","count": 4,"w": 20},
+      {"bmp": "GL2014_B.png","w": 17,"x": 80},
+      {"bmp": "GL2014_B.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2014_B.png","w": 17,"x": 102},
+      {"bmp": "GL2014_B.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PBAG","x": -14}
+    ]
+  },
+  //Livery ombak bawah
+  {
+    "id": "$ITPYK_TR_K3L11",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2010_K2.png","count": 4,"w": 20},
+      {"bmp": "GL2010_K2.png","w": 17,"x": 80},
+      {"bmp": "GL2010_K2.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2010_K2.png","w": 17,"x": 102},
+      {"bmp": "GL2010_K2.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  //Livery ombak satwa
+  {
+    "id": "$ITPYK_TR_K3L12",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2012_K3SATWA.png","count": 4,"w": 20},
+      {"bmp": "GL2012_K3SATWA.png","w": 17,"x": 80},
+      {"bmp": "GL2012_K3SATWA.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2012_K3SATWA.png","w": 17,"x": 102},
+      {"bmp": "GL2012_K3SATWA.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  //Livery merah biru
+  {
+    "id": "$ITPYK_TR_K3L02",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2002_K3.png","count": 4,"w": 20},
+      {"bmp": "GL2002_K3.png","w": 17,"x": 80},
+      {"bmp": "GL2002_K3.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2002_K3.png","w": 17,"x": 102},
+      {"bmp": "GL2002_K3.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  //Livery perumka
+  {
+    "id": "$ITPYK_TR_K3L50",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL1950_K3.png","count": 4,"w": 20},
+      {"bmp": "GL1950_K3.png","w": 17,"x": 80},
+      {"bmp": "GL1950_K3.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL1950_K3.png","w": 17,"x": 102},
+      {"bmp": "GL1950_K3.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_BL50",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL1950_B.png","count": 4,"w": 20},
+      {"bmp": "GL1950_B.png","w": 17,"x": 80},
+      {"bmp": "GL1950_B.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL1950_B.png","w": 17,"x": 102},
+      {"bmp": "GL1950_B.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PBAG","x": -14}
+    ]
+  },
+  //Livery merahkeorenan putih
+  {
+    "id": "$ITPYK_TR_K3L60",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL1960_K3.png","count": 4,"w": 20},
+      {"bmp": "GL1960_K3.png","w": 17,"x": 80},
+      {"bmp": "GL1960_K3.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL1960_K3.png","w": 17,"x": 102},
+      {"bmp": "GL1960_K3.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_BL60",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL1960_B.png","count": 4,"w": 20},
+      {"bmp": "GL1960_B.png","w": 17,"x": 80},
+      {"bmp": "GL1960_B.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL1960_B.png","w": 17,"x": 102},
+      {"bmp": "GL1960_B.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PBAG","x": -14}
+    ]
+  },
+  //Livery biru hijau
+  {
+    "id": "$ITPYK_TR_K3L90",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL1990_K2.png","count": 4,"w": 20},
+      {"bmp": "GL1990_K2.png","w": 17,"x": 80},
+      {"bmp": "GL1990_K2.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL1990_K2.png","w": 17,"x": 102},
+      {"bmp": "GL1990_K2.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  //Livery Panah biru
+  {
+    "id": "$ITPYK_TR_K3L06",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2006_K3.png","count": 4,"w": 20},
+      {"bmp": "GL2006_K3.png","w": 17,"x": 80},
+      {"bmp": "GL2006_K3.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2006_K3.png","w": 17,"x": 102},
+      {"bmp": "GL2006_K3.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  //Livery Ekonomi putih hijau kuning.
+  {
+    "id": "$ITPYK_TR_K3L85",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL1985_K3.png","count": 4,"w": 20},
+      {"bmp": "GL1985_K3.png","w": 17,"x": 80},
+      {"bmp": "GL1985_K3.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL1985_K3.png","w": 17,"x": 102},
+      {"bmp": "GL1985_K3.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_K3L86",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL1985_K2.png","count": 4,"w": 20},
+      {"bmp": "GL1985_K2.png","w": 17,"x": 80},
+      {"bmp": "GL1985_K2.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL1985_K2.png","w": 17,"x": 102},
+      {"bmp": "GL1985_K2.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_K3L87",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL1985_K1.png","count": 4,"w": 20},
+      {"bmp": "GL1985_K1.png","w": 17,"x": 80},
+      {"bmp": "GL1985_K1.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL1985_K1.png","w": 17,"x": 102},
+      {"bmp": "GL1985_K1.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_BL85",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL1985_B.png","count": 4,"w": 20},
+      {"bmp": "GL1985_B.png","w": 17,"x": 80},
+      {"bmp": "GL1985_B.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL1985_B.png","w": 17,"x": 102},
+      {"bmp": "GL1985_B.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PBAG","x": -14}
+    ]
+  },
+  //Livery Endemik Sumbar
+  {
+    "id": "$ITPYK_TR_K3L14",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2014_K3.png","count": 4,"w": 20},
+      {"bmp": "GL2014_K3.png","w": 17,"x": 80},
+      {"bmp": "GL2014_K3.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2014_K3.png","w": 17,"x": 102},
+      {"bmp": "GL2014_K3.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  //Compartment
+  {
+    "id": "$ITPYK_TR_K3LCMP",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2024_T.png","count": 4,"w": 20},
+      {"bmp": "GL2024_T.png","w": 17,"x": 80},
+      {"bmp": "GL2024_T.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2024_T.png","w": 17,"x": 102},
+      {"bmp": "GL2024_T.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  //Livery Panoramic 
+  {
+    "id": "$ITPYK_TR_K3LPAN",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2024_K1PAN.png","count": 4,"w": 20},
+      {"bmp": "GL2024_K1PAN.png","w": 17,"x": 80},
+      {"bmp": "GL2024_K1PAN.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2024_K1PAN.png","w": 17,"x": 102},
+      {"bmp": "GL2024_K1PAN.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  //Livery Priority 
+  {
+    "id": "$ITPYK_TR_K3LPRJ",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "GL2014_SPRIORITY.png","count": 4,"w": 20},
+      {"bmp": "GL2014_SPRIORITY.png","w": 17,"x": 80},
+      {"bmp": "GL2014_SPRIORITY.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "GL2014_SPRIORITY.png","w": 17,"x": 102},
+      {"bmp": "GL2014_SPRIORITY.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  }
+]p": "Gerbong_L1987_EKO.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "Gerbong_L1987_EKO.png","w": 17,"x": 102},
+      {"bmp": "Gerbong_L1987_EKO.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_BL85",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "Gerbong_L1985_BAG.png","count": 4,"w": 20},
+      {"bmp": "Gerbong_L1985_BAG.png","w": 17,"x": 80},
+      {"bmp": "Gerbong_L1985_BAG.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "Gerbong_L1985_BAG.png","w": 17,"x": 102},
+      {"bmp": "Gerbong_L1985_BAG.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PBAG","x": -14}
+    ]
+  },
+  //Livery Endemik Sumbar
+  {
+    "id": "$ITPYK_TR_K3L14",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "Gerbong_L2014_EKO.png","count": 4,"w": 20},
+      {"bmp": "Gerbong_L2014_EKO.png","w": 17,"x": 80},
+      {"bmp": "Gerbong_L2014_EKO.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "Gerbong_L2014_EKO.png","w": 17,"x": 102},
+      {"bmp": "Gerbong_L2014_EKO.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  //Express Trainset
+  {
+    "id": "$ITPYK_TR_K3LABM",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "Gerbong_LBromoAn.png","count": 4,"w": 20},
+      {"bmp": "Gerbong_LBromoAn.png","w": 17,"x": 80},
+      {"bmp": "Gerbong_LBromoAn.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "Gerbong_LBromoAn.png","w": 17,"x": 102},
+      {"bmp": "Gerbong_LBromoAn.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_K3LDPG",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "Gerbong_LDwipangga.png","count": 4,"w": 20},
+      {"bmp": "Gerbong_LDwipangga.png","w": 17,"x": 80},
+      {"bmp": "Gerbong_LDwipangga.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "Gerbong_LDwipangga.png","w": 17,"x": 102},
+      {"bmp": "Gerbong_LDwipangga.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_K3LTSK",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "Gerbong_LTasaka.png","count": 4,"w": 20},
+      {"bmp": "Gerbong_LTasaka.png","w": 17,"x": 80},
+      {"bmp": "Gerbong_LTasaka.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "Gerbong_LTasaka.png","w": 17,"x": 102},
+      {"bmp": "Gerbong_LTasaka.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  {
+    "id": "$ITPYK_TR_K3LCMP",
+    "type": "train car",
+    "author":"Yakka STDS",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "Gerbong_LCompartment.png","count": 4,"w": 20},
+      {"bmp": "Gerbong_LCompartment.png","w": 17,"x": 80},
+      {"bmp": "Gerbong_LCompartment.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "Gerbong_LCompartment.png","w": 17,"x": 102},
+      {"bmp": "Gerbong_LCompartment.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false,
+    "animation": [
+      {"id": "$ITPYK_ANI_PWAG","x": -14}
+    ]
+  },
+  //Lainnya
+  //Livery Singkarak
+  {
+    "id": "$ITPYK_TR_K3LSKR",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "Gerbong_LSingkarak.png","count": 4,"w": 20},
+      {"bmp": "Gerbong_LSingkarak.png","w": 17,"x": 80},
+      {"bmp": "Gerbong_LSingkarak.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "Gerbong_LSingkarak.png","w": 17,"x": 102},
+      {"bmp": "Gerbong_LSingkarak.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  //Livery Panoramic 
+  {
+    "id": "$ITPYK_TR_K3LPAN",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "Gerbong_LPanoramic.png","count": 4,"w": 20},
+      {"bmp": "Gerbong_LPanoramic.png","w": 17,"x": 80},
+      {"bmp": "Gerbong_LPanoramic.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "Gerbong_LPanoramic.png","w": 17,"x": 102},
+      {"bmp": "Gerbong_LPanoramic.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  //Livery Priority 
+  {
+    "id": "$ITPYK_TR_K3LPRJ",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "Gerbong_LPrija.png","count": 4,"w": 20},
+      {"bmp": "Gerbong_LPrija.png","w": 17,"x": 80},
+      {"bmp": "Gerbong_LPrija.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "Gerbong_LPrija.png","w": 17,"x": 102},
+      {"bmp": "Gerbong_LPrija.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  },
+  {
+    "id": "$ITPYK_TR_K3KAP",
+    "type": "train car",
+    "template": "$ITPYK_TEMP_GERPEN01",
+    "frames": [
+      {"bmp": "Gerbong_LKapuas.png","count": 4,"w": 20},
+      {"bmp": "Gerbong_LKapuas.png","w": 17,"x": 80},
+      {"bmp": "Gerbong_LKapuas.png","w": 5,"x": 97,"handle x":-3},
+      {"bmp": "Gerbong_LKapuas.png","w": 17,"x": 102},
+      {"bmp": "Gerbong_LKapuas.png","w": 5,"x": 119,"handle x":-3}
+    ],
+    "frames per variant": 8,
+    "chargeable": false
+  }
+]

@@ -1,0 +1,166 @@
+[
+  // add     "level": 1, for diagonals
+  {
+    "id":"$ITPYK_TEMPDECAL00",
+    "type":"template",
+    "category": "$ITPYK_CAT_TRW01",
+    "edge frames": [{"bmp": "edge_frames.png","w": 16,"count": 12}],
+    "edge border frames": [{"bmp": "edge_border_frames.png","w": 16,"count": 32}],
+    "price":1000,
+    "price factor":0,
+    "water":false,
+    "pollution":false,
+    "blending":false
+  },
+  
+  {
+    "id":"$ITPYK_DECALDIRT00",
+    "type":"ground",
+    "template":"$ITPYK_TEMPDECAL00",
+    "title id":"draft_ITPYK_STR_TRDN_title",
+    "text id":"draft_ITPYK_STR_TRDN_text",
+    "blending":true,
+    "frames":[
+      {"bmp":"Decal_dirt.png","w":32,"count":4,"copies":3}
+    ],
+    "border frames":[
+      {"bmp":"Decal_dirt.png","w":32,"count":4,"copies":3}
+    ],
+    "map color": {"r": 139,"g": 127,"b": 117}
+  },
+  {
+    "id":"$ITPYK_DECALDIRT01",
+    "type":"ground",
+    "template":"$ITPYK_TEMPDECAL00",
+    "title id":"draft_ITPYK_STR_TRDN_title",
+    "text id":"draft_ITPYK_STR_TRDN_text",
+    "level":1,
+    "frames":[
+      {"bmp":"Decal_dirt_dia.png","w":32,"x":0}
+    ],
+    "border frames":[
+      {"bmp":"Decal_dirt_dia.png","w":32,"x":0}
+    ],
+    "map color": {"r": 139,"g": 127,"b": 117}
+  },
+  {
+    "id":"$ITPYK_DECALDIRT02",
+    "type":"ground",
+    "template":"$ITPYK_TEMPDECAL00",
+    "title id":"draft_ITPYK_STR_TRDN_title",
+    "text id":"draft_ITPYK_STR_TRDN_text",
+    "level":1,
+    "frames":[
+      {"bmp":"Decal_dirt_dia.png","w":32,"x":32}
+    ],
+    "border frames":[
+      {"bmp":"Decal_dirt_dia.png","w":32,"x":32}
+    ],
+    "map color": {"r": 139,"g": 127,"b": 117}
+  },
+  {
+    "id":"$ITPYK_DECALDIRT03",
+    "type":"ground",
+    "template":"$ITPYK_TEMPDECAL00",
+    "title id":"draft_ITPYK_STR_TRDN_title",
+    "text id":"draft_ITPYK_STR_TRDN_text",
+    "level":1,
+    "frames":[
+      {"bmp":"Decal_dirt_dia.png","w":32,"x":64}
+    ],
+    "border frames":[
+      {"bmp":"Decal_dirt_dia.png","w":32,"x":64}
+    ],
+    "map color": {"r": 139,"g": 127,"b": 117}
+  },
+  {
+    "id":"$ITPYK_DECALDIRT04",
+    "type":"ground",
+    "template":"$ITPYK_TEMPDECAL00",
+    "title id":"draft_ITPYK_STR_TRDN_title",
+    "text id":"draft_ITPYK_STR_TRDN_text",
+    "level":1,
+    "frames":[
+      {"bmp":"Decal_dirt_dia.png","w":32,"x":96}
+    ],
+    "border frames":[
+      {"bmp":"Decal_dirt_dia.png","w":32,"x":96}
+    ],
+    "map color": {"r": 139,"g": 127,"b": 117}
+  },
+  
+  {
+    "id":"$ITPYK_DECALCONCRETE00",
+    "type":"ground",
+    "template":"$ITPYK_TEMPDECAL00",
+    "title id":"draft_ITPYK_STR_TRDM_title",
+    "text id":"draft_ITPYK_STR_TRDM_text",
+    "frames":[
+      {"bmp":"Decal_concrete.png","w":32,"count":4,"copies":3}
+    ],
+    "border frames":[
+      {"bmp":"Decal_concrete.png","w":32,"count":4,"copies":3}
+    ],
+    "map color": {"r": 140,"g": 140,"b": 140}
+  },
+  {
+    "id":"$ITPYK_DECALCONCRETE01",
+    "type":"ground",
+    "template":"$ITPYK_TEMPDECAL00",
+    "title id":"draft_ITPYK_STR_TRDM_title",
+    "text id":"draft_ITPYK_STR_TRDM_text",
+    "level":1,
+    "frames":[
+      {"bmp":"Decal_concrete_dia.png","w":32,"x":0}
+    ],
+    "border frames":[
+      {"bmp":"Decal_concrete_dia.png","w":32,"x":0}
+    ],
+    "map color": {"r": 140,"g": 140,"b": 140}
+  },
+  {
+    "id":"$ITPYK_DECALCONCRETE02",
+    "type":"ground",
+    "template":"$ITPYK_TEMPDECAL00",
+    "title id":"draft_ITPYK_STR_TRDM_title",
+    "text id":"draft_ITPYK_STR_TRDM_text",
+    "level":1,
+    "frames":[
+      {"bmp":"Decal_concrete_dia.png","w":32,"x":32}
+    ],
+    "border frames":[
+      {"bmp":"Decal_concrete_dia.png","w":32,"x":32}
+    ],
+    "map color": {"r": 140,"g": 140,"b": 140}
+  },
+  {
+    "id":"$ITPYK_DECALCONCRETE03",
+    "type":"ground",
+    "template":"$ITPYK_TEMPDECAL00",
+    "title id":"draft_ITPYK_STR_TRDM_title",
+    "text id":"draft_ITPYK_STR_TRDM_text",
+    "level":1,
+    "frames":[
+      {"bmp":"Decal_concrete_dia.png","w":32,"x":64}
+    ],
+    "border frames":[
+      {"bmp":"Decal_concrete_dia.png","w":32,"x":64}
+    ],
+    "map color": {"r": 140,"g": 140,"b": 140}
+  },
+  {
+    "id":"$ITPYK_DECALCONCRETE04",
+    "type":"ground",
+    "template":"$ITPYK_TEMPDECAL00",
+    "title id":"draft_ITPYK_STR_TRDM_title",
+    "text id":"draft_ITPYK_STR_TRDM_text",
+    "level":1,
+    "frames":[
+      {"bmp":"Decal_concrete_dia.png","w":32,"x":96}
+    ],
+    "border frames":[
+      {"bmp":"Decal_concrete_dia.png","w":32,"x":96}
+    ],
+    "map color": {"r": 140,"g": 140,"b": 140}
+  }
+]
